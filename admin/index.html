@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Panel · Detallarte HANDMADE</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <div id="login" class="login" hidden>
+    <form id="login-form" class="login-card">
+      <div class="brand">Detallarte <span>HANDMADE</span></div>
+      <h1>Panel de administración</h1>
+      <label>Usuario<input name="user" autocomplete="username" required></label>
+      <label>Contraseña<input name="password" type="password" autocomplete="current-password" required></label>
+      <button class="btn primary" type="submit">Entrar</button>
+      <p class="form-error" role="alert"></p>
+    </form>
+  </div>
+
+  <div id="app" class="layout" hidden>
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">Detallarte <span>HANDMADE</span></div>
+      <nav id="nav">
+        <p class="nav-group">Tienda</p>
+        <a href="#/resumen" data-route="resumen">Resumen</a>
+        <a href="#/encargos" data-route="encargos">Encargos <b class="badge" id="badge-orders" hidden></b></a>
+        <a href="#/mensajes" data-route="mensajes">Mensajes <b class="badge" id="badge-messages" hidden></b></a>
+        <p class="nav-group">Catálogo</p>
+        <a href="#/productos" data-route="productos">Productos</a>
+        <a href="#/colecciones" data-route="colecciones">Colecciones y líneas</a>
+        <a href="#/telas" data-route="telas">Telas</a>
+        <a href="#/opciones" data-route="opciones">Colores, cintas y charms</a>
+        <p class="nav-group">Web</p>
+        <a href="#/configuracion" data-route="configuracion">Configuración</a>
+        <a href="#/traducciones" data-route="traducciones">Textos en inglés</a>
+        <a href="#/imagenes" data-route="imagenes">Imágenes</a>
+        <a href="#/publicar" data-route="publicar">Publicar y copias</a>
+        <a href="#/usuarios" data-route="usuarios">Usuarios</a>
+      </nav>
+      <div class="sidebar-foot">
+        <a id="front-link" target="_blank" rel="noopener" hidden>Ver la web ↗</a>
+        <span id="who"></span>
+        <button class="link" id="logout" type="button">Cerrar sesión</button>
+      </div>
+    </aside>
+    <div class="main">
+      <header class="topbar">
+        <button class="btn icon" id="menu-toggle" type="button" aria-label="Menú">☰</button>
+        <h1 id="page-title">Resumen</h1>
+        <div id="page-actions" class="actions"></div>
+      </header>
+      <main id="view" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <dialog id="dialog"><div id="dialog-body"></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,3807 @@
+{
+  "config": {
+    "brand": "Detallarte HANDMADE",
+    "orderEmail": "detallartestudio@hotmail.com",
+    "formEndpoint": "https://formsubmit.co/ajax/",
+    "contact": {
+      "email": "detallartestudio@hotmail.com",
+      "whatsapp": "",
+      "location": "Hecho a mano en España"
+    },
+    "instagram": {
+      "user": "detallartestudio_",
+      "feedUrl": "",
+      "posts": []
+    },
+    "photos": {
+      "taller": "assets/img/productos/saquito-arras.jpg",
+      "telas": "",
+      "mum-beauty": "assets/img/colecciones/mum-beauty-linea.jpg",
+      "woman": "assets/img/colecciones/woman-linea.jpg",
+      "baby": "assets/img/colecciones/baby.jpg",
+      "extras": "assets/img/colecciones/extras.jpg",
+      "special": "assets/img/colecciones/special.jpg"
+    },
+    "mostVisited": "bloom-bolso",
+    "currency": "EUR",
+    "embroidery": {
+      "pricePerInitial": 4,
+      "maxInitials": 3,
+      "namePriceIncluded": true
+    },
+    "ruffles": {
+      "price": 3
+    },
+    "pack": {
+      "minItems": 2,
+      "discountPercent": 5,
+      "discountMode": "total"
+    },
+    "club": {
+      "minPurchase": 50
+    },
+    "firstOrder": {
+      "discountPercent": 10,
+      "minTotal": 50
+    }
+  },
+  "data": {
+    "fabrics": [
+      {
+        "id": "muselina-flores-azules",
+        "name": "Muselina flores azules",
+        "status": "disponible",
+        "tone": "#ddd6d2",
+        "tile": "assets/img/telas/muselina-flores-azules.jpg",
+        "tileSize": 177
+      },
+      {
+        "id": "vichy-beige",
+        "name": "Vichy beige",
+        "status": "disponible",
+        "tone": "#d2af98",
+        "tile": "assets/img/telas/vichy-beige.jpg",
+        "tileSize": 181
+      },
+      {
+        "id": "diente-leon",
+        "name": "Diente de león celeste",
+        "status": "disponible",
+        "tone": "#a0a5a6",
+        "tile": "assets/img/telas/diente-leon.jpg",
+        "tileSize": 152
+      },
+      {
+        "id": "flores-frambuesa",
+        "name": "Ramitas frambuesa",
+        "status": "disponible",
+        "tone": "#c07167",
+        "tile": "assets/img/telas/flores-frambuesa.jpg",
+        "tileSize": 126
+      },
+      {
+        "id": "florecitas-rosa",
+        "name": "Florecitas rosa",
+        "status": "disponible",
+        "tone": "#e5b099",
+        "tile": "assets/img/telas/florecitas-rosa.jpg",
+        "tileSize": 184
+      },
+      {
+        "id": "escamas-frambuesa",
+        "name": "Escamas frambuesa",
+        "status": "disponible",
+        "tone": "#ab615f",
+        "tile": "assets/img/telas/escamas-frambuesa.jpg",
+        "tileSize": 169
+      },
+      {
+        "id": "flores-rosa-claro",
+        "name": "Flores rosa claro",
+        "status": "disponible",
+        "tone": "#dabbb6",
+        "tile": "assets/img/telas/flores-rosa-claro.jpg",
+        "tileSize": 149
+      },
+      {
+        "id": "muselina-azul",
+        "name": "Muselina azul",
+        "status": "disponible",
+        "tone": "#818e97",
+        "tile": "assets/img/telas/muselina-azul.jpg",
+        "tileSize": 250
+      },
+      {
+        "id": "geometrico-salvia",
+        "name": "Geométrico salvia",
+        "status": "disponible",
+        "tone": "#7e7359",
+        "tile": "assets/img/telas/geometrico-salvia.jpg",
+        "tileSize": 143
+      },
+      {
+        "id": "floral-verde",
+        "name": "Floral verde",
+        "status": "disponible",
+        "tone": "#a3927e",
+        "tile": "assets/img/telas/floral-verde.jpg",
+        "tileSize": 155
+      },
+      {
+        "id": "azul-marino",
+        "name": "Loneta azul marino",
+        "status": "disponible",
+        "tone": "#2e376d",
+        "tile": "assets/img/telas/azul-marino.jpg",
+        "tileSize": 129
+      },
+      {
+        "id": "muselina-crema",
+        "name": "Muselina crema",
+        "status": "disponible",
+        "tone": "#e8e0d9",
+        "tile": "assets/img/telas/muselina-crema.jpg",
+        "tileSize": 109
+      },
+      {
+        "id": "lino-azul",
+        "name": "Lino azul grisáceo",
+        "status": "disponible",
+        "tone": "#758288",
+        "tile": "assets/img/telas/lino-azul.jpg",
+        "tileSize": 224
+      }
+    ],
+    "sashFabrics": [
+      {
+        "id": "fajin-topos-cara",
+        "name": "Jacquard topos chocolate · cara",
+        "status": "disponible",
+        "tone": "#7f6c56",
+        "tile": "assets/img/telas/fajin-topos-cara.jpg",
+        "tileSize": 120,
+        "reversible": true
+      },
+      {
+        "id": "fajin-topos-reverso",
+        "name": "Jacquard topos chocolate · reverso",
+        "status": "disponible",
+        "tone": "#877156",
+        "tile": "assets/img/telas/fajin-topos-reverso.jpg",
+        "tileSize": 120,
+        "reversible": true
+      },
+      {
+        "id": "fajin-trazos-cara",
+        "name": "Jacquard trazos azul humo · cara",
+        "status": "disponible",
+        "tone": "#74716d",
+        "tile": "assets/img/telas/fajin-trazos-cara.jpg",
+        "tileSize": 120,
+        "reversible": true
+      },
+      {
+        "id": "fajin-trazos-reverso",
+        "name": "Jacquard trazos azul humo · reverso",
+        "status": "disponible",
+        "tone": "#67615e",
+        "tile": "assets/img/telas/fajin-trazos-reverso.jpg",
+        "tileSize": 120,
+        "reversible": true
+      },
+      {
+        "id": "fajin-damasco",
+        "name": "Damasco verde oliva",
+        "status": "disponible",
+        "tone": "#a79980",
+        "tile": "assets/img/telas/fajin-damasco.jpg",
+        "tileSize": 120
+      },
+      {
+        "id": "fajin-rombos",
+        "name": "Rombos multicolor",
+        "status": "disponible",
+        "tone": "#978d87",
+        "tile": "assets/img/telas/fajin-rombos.jpg",
+        "tileSize": 120
+      },
+      {
+        "id": "fajin-chenilla-azul",
+        "name": "Chenilla azul vaquero",
+        "status": "disponible",
+        "tone": "#4f6a7a",
+        "tile": "assets/img/telas/fajin-chenilla-azul.jpg",
+        "tileSize": 120
+      },
+      {
+        "id": "fajin-burdeos",
+        "name": "Sarga burdeos",
+        "status": "disponible",
+        "tone": "#a7494f",
+        "tile": "assets/img/telas/fajin-burdeos.jpg",
+        "tileSize": 120
+      },
+      {
+        "id": "fajin-azul",
+        "name": "Raso azul francia",
+        "status": "disponible",
+        "tone": "#5372bd",
+        "tile": "assets/img/telas/fajin-azul.jpg",
+        "tileSize": 120
+      }
+    ],
+    "threadColors": [
+      {
+        "id": "blanco",
+        "name": "Blanco",
+        "hex": "#ffffff"
+      },
+      {
+        "id": "crudo",
+        "name": "Crudo",
+        "hex": "#efe4cf"
+      },
+      {
+        "id": "rosa",
+        "name": "Rosa",
+        "hex": "#d98c96"
+      },
+      {
+        "id": "salvia",
+        "name": "Salvia",
+        "hex": "#7f9a78"
+      },
+      {
+        "id": "azul",
+        "name": "Azul",
+        "hex": "#5f7fa3"
+      },
+      {
+        "id": "dorado",
+        "name": "Dorado",
+        "hex": "#c59a4a"
+      },
+      {
+        "id": "chocolate",
+        "name": "Chocolate",
+        "hex": "#6e4b3a"
+      }
+    ],
+    "embroideryFonts": [
+      {
+        "id": "script",
+        "name": "A mano",
+        "css": "'Comic Sans MS', 'Comic Neue', 'Chalkboard SE', cursive",
+        "scale": 0.82
+      },
+      {
+        "id": "serif",
+        "name": "A mano",
+        "css": "'Comic Sans MS', 'Comic Neue', 'Chalkboard SE', cursive",
+        "scale": 0.82
+      },
+      {
+        "id": "round",
+        "name": "A mano",
+        "css": "'Comic Sans MS', 'Comic Neue', 'Chalkboard SE', cursive",
+        "scale": 0.82
+      }
+    ],
+    "ribbons": {
+      "raso": [
+        {
+          "id": "blanco",
+          "name": "Blanco",
+          "hex": "#fbf9f4"
+        },
+        {
+          "id": "marfil",
+          "name": "Marfil",
+          "hex": "#f1e6d0"
+        },
+        {
+          "id": "rosa",
+          "name": "Rosa empolvado",
+          "hex": "#e6c1bc"
+        },
+        {
+          "id": "beige",
+          "name": "Beige",
+          "hex": "#d6bf9f"
+        },
+        {
+          "id": "salvia",
+          "name": "Verde salvia",
+          "hex": "#a7b99f"
+        },
+        {
+          "id": "celeste",
+          "name": "Azul bebé",
+          "hex": "#bdd1e4"
+        }
+      ],
+      "terciopelo": [
+        {
+          "id": "verde",
+          "name": "Verde botella",
+          "hex": "#2f4a3a"
+        },
+        {
+          "id": "camel",
+          "name": "Camel",
+          "hex": "#ad8760"
+        },
+        {
+          "id": "rosa",
+          "name": "Rosa palo",
+          "hex": "#d3a4a1"
+        },
+        {
+          "id": "marino",
+          "name": "Azul marino",
+          "hex": "#2d3b57"
+        },
+        {
+          "id": "burdeos",
+          "name": "Burdeos",
+          "hex": "#6d2a35"
+        },
+        {
+          "id": "gris",
+          "name": "Gris perla",
+          "hex": "#b8b5ae"
+        }
+      ],
+      "espiga": [
+        {
+          "id": "crudo",
+          "name": "Crudo",
+          "hex": "#ebe1cc"
+        },
+        {
+          "id": "beige",
+          "name": "Beige",
+          "hex": "#d2b993"
+        },
+        {
+          "id": "rosa",
+          "name": "Rosa",
+          "hex": "#deb0aa"
+        },
+        {
+          "id": "salvia",
+          "name": "Salvia",
+          "hex": "#9fb196"
+        },
+        {
+          "id": "azul",
+          "name": "Azul",
+          "hex": "#94aecb"
+        },
+        {
+          "id": "mostaza",
+          "name": "Mostaza",
+          "hex": "#cf9c3c"
+        }
+      ]
+    },
+    "towelColors": [
+      {
+        "id": "blanco",
+        "name": "Blanco",
+        "hex": "#f8f6f1"
+      },
+      {
+        "id": "crudo",
+        "name": "Crudo",
+        "hex": "#ece3d2"
+      },
+      {
+        "id": "beige",
+        "name": "Beige",
+        "hex": "#d8c3a6"
+      },
+      {
+        "id": "rosa",
+        "name": "Rosa empolvado",
+        "hex": "#e5c0bb"
+      },
+      {
+        "id": "salvia",
+        "name": "Verde salvia",
+        "hex": "#a9b9a0"
+      },
+      {
+        "id": "celeste",
+        "name": "Azul bebé",
+        "hex": "#bccfe2"
+      },
+      {
+        "id": "gris",
+        "name": "Gris perla",
+        "hex": "#c4c1bb"
+      },
+      {
+        "id": "marino",
+        "name": "Azul marino",
+        "hex": "#34405e"
+      }
+    ],
+    "biasColors": [
+      {
+        "id": "blanco",
+        "name": "Blanco",
+        "hex": "#f8f6f1"
+      },
+      {
+        "id": "crudo",
+        "name": "Crudo",
+        "hex": "#ece3d2"
+      },
+      {
+        "id": "mostaza",
+        "name": "Mostaza",
+        "hex": "#d6a032"
+      },
+      {
+        "id": "rosa",
+        "name": "Rosa",
+        "hex": "#e1aaa6"
+      },
+      {
+        "id": "salvia",
+        "name": "Salvia",
+        "hex": "#93a98d"
+      },
+      {
+        "id": "celeste",
+        "name": "Celeste",
+        "hex": "#a9c3de"
+      },
+      {
+        "id": "marino",
+        "name": "Marino",
+        "hex": "#34405e"
+      },
+      {
+        "id": "terracota",
+        "name": "Terracota",
+        "hex": "#c27a5c"
+      }
+    ],
+    "zipperColors": [
+      {
+        "id": "blanco",
+        "name": "Blanco",
+        "hex": "#f6f4ef"
+      },
+      {
+        "id": "crudo",
+        "name": "Crudo",
+        "hex": "#e9dfcb"
+      },
+      {
+        "id": "beige",
+        "name": "Beige",
+        "hex": "#d3bb98"
+      },
+      {
+        "id": "rosa",
+        "name": "Rosa",
+        "hex": "#e1aaa6"
+      },
+      {
+        "id": "salvia",
+        "name": "Salvia",
+        "hex": "#93a98d"
+      },
+      {
+        "id": "azul",
+        "name": "Azul",
+        "hex": "#7f9cc0"
+      },
+      {
+        "id": "negro",
+        "name": "Negro",
+        "hex": "#2a2626"
+      }
+    ],
+    "zipPullers": [
+      {
+        "id": "dorado",
+        "name": "Dorado",
+        "hex": "#c9a25c"
+      },
+      {
+        "id": "plata",
+        "name": "Plata",
+        "hex": "#b9bcc0"
+      }
+    ],
+    "handleColors": [
+      {
+        "id": "beige",
+        "name": "Beige",
+        "hex": "#d3bb98"
+      },
+      {
+        "id": "crudo",
+        "name": "Crudo",
+        "hex": "#e9dfcb"
+      },
+      {
+        "id": "rosa",
+        "name": "Rosa",
+        "hex": "#deaaa4"
+      },
+      {
+        "id": "salvia",
+        "name": "Salvia",
+        "hex": "#9fb196"
+      },
+      {
+        "id": "verde",
+        "name": "Verde botella",
+        "hex": "#2f5a43"
+      },
+      {
+        "id": "azul",
+        "name": "Azul",
+        "hex": "#7f9cc0"
+      },
+      {
+        "id": "marino",
+        "name": "Marino",
+        "hex": "#34405e"
+      },
+      {
+        "id": "negro",
+        "name": "Negro",
+        "hex": "#2a2626"
+      }
+    ],
+    "charms": [
+      {
+        "id": "corazon",
+        "name": "Charm corazón dorado",
+        "price": 4,
+        "icon": "heart"
+      },
+      {
+        "id": "estrella",
+        "name": "Charm estrella",
+        "price": 4,
+        "icon": "star"
+      },
+      {
+        "id": "luna",
+        "name": "Charm luna",
+        "price": 4,
+        "icon": "moon"
+      },
+      {
+        "id": "perla",
+        "name": "Perlas nacaradas",
+        "price": 3,
+        "icon": "pearl"
+      },
+      {
+        "id": "lazo",
+        "name": "Lazo de raso",
+        "price": 3,
+        "icon": "bow"
+      },
+      {
+        "id": "pompon",
+        "name": "Pompón de algodón",
+        "price": 2,
+        "icon": "pompom"
+      },
+      {
+        "id": "inicial",
+        "name": "Inicial metálica",
+        "price": 5,
+        "icon": "letter"
+      },
+      {
+        "id": "etiqueta",
+        "name": "Etiqueta \"Hecho con amor\"",
+        "price": 2,
+        "icon": "tag"
+      }
+    ],
+    "collections": [
+      {
+        "id": "mum-beauty",
+        "name": "Mum & Beauty",
+        "tagline": "Para ellas: orden, belleza y viajes con estilo.",
+        "intro": "Neceseres y bolsas pensados para mamás que lo llevan todo: el carro, el secador, el maquillaje y la maleta del fin de semana.",
+        "lines": [
+          {
+            "id": "essential",
+            "name": "Detallarte Essential",
+            "desc": "El básico que no puede faltar en el carro del bebé."
+          },
+          {
+            "id": "hair-go",
+            "name": "Detallarte Hair & Go",
+            "desc": "Tus herramientas de pelo, protegidas y ordenadas."
+          },
+          {
+            "id": "beauty",
+            "name": "Detallarte Beauty",
+            "desc": "Espacio de sobra para productos, maquillaje y brochas."
+          },
+          {
+            "id": "mums-bag",
+            "name": "Detallarte Mum's Bag",
+            "desc": "Para escapadas, hospital y los primeros viajes."
+          }
+        ]
+      },
+      {
+        "id": "woman",
+        "name": "Woman",
+        "tagline": "Para vestir los días especiales.",
+        "intro": "Bolsos, neceseres y accesorios pensados para acompañarte en tu día a día, en tus viajes y en esos pequeños momentos especiales. Piezas hechas a mano, con detalles únicos y la posibilidad de personalizarlas a tu gusto.",
+        "lines": [
+          {
+            "id": "chalecos",
+            "name": "Chalecos",
+            "desc": "Un básico con mucho estilo. Nuevo modelo muy pronto."
+          },
+          {
+            "id": "fajines",
+            "name": "Fajines",
+            "desc": "El toque que transforma cualquier vestido."
+          }
+        ]
+      },
+      {
+        "id": "baby",
+        "name": "Baby",
+        "tagline": "Tres estilos para acompañar sus primeros paseos.",
+        "intro": "Cada línea incluye neceser, saco de capazo y bolso para carro coordinados. Elige el estilo que más te guste y combínalo con tu tela favorita.",
+        "lines": [
+          {
+            "id": "baby-calm",
+            "name": "Detallarte Baby Calm",
+            "desc": "Líneas limpias y básicas, para quien ama lo sencillo."
+          },
+          {
+            "id": "baby-bloom",
+            "name": "Detallarte Baby Bloom",
+            "desc": "Volantes delicados que lo hacen especial."
+          },
+          {
+            "id": "baby-dream",
+            "name": "Detallarte Baby Dream",
+            "desc": "Más capacidad y detalles: capucha y bolsillos exteriores."
+          }
+        ]
+      },
+      {
+        "id": "extras",
+        "name": "Extras",
+        "tagline": "Los pequeños imprescindibles del día a día.",
+        "intro": "Toallas, babitas, saquitos de muda y cambiadores para completar tu canastilla.",
+        "lines": [
+          {
+            "id": "toallas",
+            "name": "Toallas",
+            "desc": "Suaves, absorbentes y con tela a juego."
+          },
+          {
+            "id": "babitas",
+            "name": "Babitas",
+            "desc": "Prácticas y bonitas, en dos diseños."
+          },
+          {
+            "id": "saquitos",
+            "name": "Saquitos Muda",
+            "desc": "Para llevar la muda siempre a mano. Todos con opción de bordado."
+          },
+          {
+            "id": "cambiadores",
+            "name": "Cambiadores",
+            "desc": "En casa o fuera, siempre limpio y a mano."
+          },
+          {
+            "id": "hamaca",
+            "name": "Funda de hamaca",
+            "desc": "Muy pronto en el taller.",
+            "comingSoon": true
+          }
+        ]
+      },
+      {
+        "id": "special",
+        "name": "Special",
+        "tagline": "Temporada y momentos que se recuerdan siempre.",
+        "intro": "Bautizos, comuniones, bodas y nacimientos: piezas únicas para guardar como recuerdo.",
+        "lines": [
+          {
+            "id": "fundas",
+            "name": "Libros / Fundas",
+            "desc": "Fundas de tela para libros, misales y libretas."
+          },
+          {
+            "id": "cruces",
+            "name": "Cruces de Tela",
+            "desc": "Para cuna, carro, bautizos y comuniones."
+          },
+          {
+            "id": "bordados",
+            "name": "Bordados Especiales",
+            "desc": "Detalles bordados a mano para días únicos."
+          }
+        ]
+      }
+    ],
+    "products": [
+      {
+        "id": "essential-neceser-carro",
+        "zipper": true,
+        "ruffle": "optional",
+        "collection": "mum-beauty",
+        "line": "essential",
+        "name": "Neceser mamá",
+        "short": "Los imprescindibles del día a día, en cualquier bolso.",
+        "description": "Neceser acolchado pensado para llevarlo dentro de cualquier bolso o de la bolsa del carrito, sin necesidad de cargar con otro bolso. Cabe justo lo imprescindible del día a día: cartera, llaves, móvil, crema, chupete y un par de pañales.",
+        "price": 22,
+        "dims": [
+          [
+            "Medidas",
+            "22 × 15 × 8 cm"
+          ],
+          [
+            "Uso",
+            "Dentro de cualquier bolso o bolsa del carrito"
+          ],
+          [
+            "Cierre",
+            "Cremallera"
+          ],
+          [
+            "Interior",
+            "Acolchado"
+          ]
+        ],
+        "shape": {
+          "type": "pouch",
+          "w": 220,
+          "h": 150
+        },
+        "art": {
+          "src": "assets/img/articulos/essential-neceser-carro.jpg",
+          "w": 764,
+          "h": 1000,
+          "mask": true,
+          "tints": [
+            "zip"
+          ]
+        },
+        "embroidery": false
+      },
+      {
+        "id": "hairgo-dyson",
+        "slots": [
+          {
+            "id": "exterior",
+            "label": "Tela exterior"
+          },
+          {
+            "id": "interior",
+            "label": "Tela interior"
+          }
+        ],
+        "zipper": true,
+        "ruffle": "optional",
+        "collection": "mum-beauty",
+        "line": "hair-go",
+        "name": "Funda para secador",
+        "short": "Tipo Dyson: alargada y acolchada.",
+        "description": "Funda alargada y acolchada pensada para secadores tipo Dyson. Lo protege de golpes en la maleta y lo guarda junto a sus boquillas. Con asa lateral para llevarla cómodamente.",
+        "price": 38,
+        "dims": [
+          [
+            "Medidas",
+            "32 × 14 × 12 cm"
+          ],
+          [
+            "Para",
+            "Secadores tipo Dyson"
+          ],
+          [
+            "Interior",
+            "Acolchado protector"
+          ],
+          [
+            "Cierre",
+            "Cremallera"
+          ],
+          [
+            "Extra",
+            "Asa lateral"
+          ]
+        ],
+        "shape": {
+          "type": "pouch",
+          "w": 320,
+          "h": 130,
+          "handle": true
+        },
+        "art": {
+          "src": "assets/img/articulos/hairgo-dyson.jpg",
+          "w": 758,
+          "h": 1000,
+          "mask": true,
+          "mask2": true,
+          "faces": [
+            {
+              "m": [
+                1,
+                -0.25,
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        "embroidery": false
+      },
+      {
+        "id": "hairgo-planchas",
+        "slots": [
+          {
+            "id": "tela",
+            "label": "Tela"
+          },
+          {
+            "id": "volante",
+            "label": "Tela del volante"
+          }
+        ],
+        "collection": "mum-beauty",
+        "line": "hair-go",
+        "name": "Funda para plancha de pelo",
+        "short": "Tipo sobre, acolchada y con volantes.",
+        "description": "Funda tipo sobre, acolchada y rematada con volantes. Protege la plancha en la maleta o el cajón y se cierra con solapa.",
+        "price": 28,
+        "dims": [
+          [
+            "Medidas",
+            "36 × 14 cm"
+          ],
+          [
+            "Forma",
+            "Tipo sobre"
+          ],
+          [
+            "Interior",
+            "Acolchado"
+          ],
+          [
+            "Detalle",
+            "Volantes"
+          ],
+          [
+            "Cierre",
+            "Solapa"
+          ]
+        ],
+        "shape": {
+          "type": "pouch",
+          "w": 320,
+          "h": 120,
+          "flap": true,
+          "ruffle": true
+        },
+        "embroidery": false
+      },
+      {
+        "id": "beauty-cuadrado",
+        "zipper": true,
+        "ruffle": "optional",
+        "collection": "mum-beauty",
+        "line": "beauty",
+        "name": "Neceser de maquillaje",
+        "short": "Amplio y acolchado, para todo tu maquillaje.",
+        "description": "Neceser amplio y acolchado para meter todo tipo de maquillaje, brochas y productos. Su forma de caja se mantiene de pie y se abre de par en par; con asa de mano para llevarlo colgado de la muñeca.",
+        "price": 34,
+        "dims": [
+          [
+            "Medidas",
+            "25 × 17 × 15 cm"
+          ],
+          [
+            "Interior",
+            "Amplio y acolchado"
+          ],
+          [
+            "Cierre",
+            "Cremallera"
+          ],
+          [
+            "Extra",
+            "Asa de muñeca"
+          ]
+        ],
+        "shape": {
+          "type": "pouch",
+          "w": 250,
+          "h": 170,
+          "square": true,
+          "handle": true
+        },
+        "art": {
+          "src": "assets/img/articulos/beauty-cuadrado.jpg",
+          "w": 1000,
+          "h": 667,
+          "mask": true,
+          "faces": [
+            {
+              "m": [
+                1,
+                0,
+                0,
+                1
+              ]
+            },
+            {
+              "clip": [
+                [
+                  718,
+                  170
+                ],
+                [
+                  810,
+                  170
+                ],
+                [
+                  810,
+                  610
+                ],
+                [
+                  718,
+                  610
+                ]
+              ],
+              "m": [
+                0.35,
+                0.08,
+                0,
+                1
+              ],
+              "o": [
+                718,
+                200
+              ]
+            },
+            {
+              "clip": [
+                [
+                  190,
+                  140
+                ],
+                [
+                  800,
+                  140
+                ],
+                [
+                  800,
+                  203
+                ],
+                [
+                  190,
+                  210
+                ]
+              ],
+              "m": [
+                1,
+                0,
+                0.33,
+                -0.37
+              ],
+              "o": [
+                200,
+                205
+              ]
+            }
+          ]
+        },
+        "embroidery": false
+      },
+      {
+        "id": "mumsbag-weekend",
+        "slots": [
+          {
+            "id": "principal",
+            "label": "Tela principal"
+          },
+          {
+            "id": "bolsillo",
+            "label": "Tela del bolsillo"
+          }
+        ],
+        "zipper": true,
+        "collection": "mum-beauty",
+        "line": "mums-bag",
+        "name": "Bolsa de fin de semana",
+        "short": "Con bolsillo exterior y asas largas.",
+        "description": "Bolsa amplia con bolsillo exterior y asas largas para llevarla al hombro. Perfecta para escapadas de fin de semana.",
+        "price": 65,
+        "dims": [
+          [
+            "Medidas",
+            "50 × 30 × 25 cm"
+          ],
+          [
+            "Asas",
+            "Largas (al hombro)"
+          ],
+          [
+            "Bolsillos",
+            "1 exterior"
+          ],
+          [
+            "Base",
+            "Reforzada"
+          ]
+        ],
+        "shape": {
+          "type": "bag",
+          "w": 300,
+          "h": 190,
+          "handles": "long",
+          "pockets": "exterior"
+        },
+        "art": {
+          "src": "assets/img/articulos/mumsbag-weekend.jpg",
+          "w": 649,
+          "h": 726,
+          "mask": true,
+          "mask2": true,
+          "faces": [
+            {
+              "m": [
+                1,
+                0,
+                0,
+                1
+              ]
+            },
+            {
+              "clip": [
+                [
+                  0,
+                  40
+                ],
+                [
+                  232,
+                  40
+                ],
+                [
+                  232,
+                  580
+                ],
+                [
+                  0,
+                  580
+                ]
+              ],
+              "m": [
+                0.6,
+                0.06,
+                0,
+                1
+              ],
+              "o": [
+                30,
+                90
+              ]
+            }
+          ]
+        },
+        "embroidery": false
+      },
+      {
+        "id": "mumsbag-hospital",
+        "slots": [
+          {
+            "id": "principal",
+            "label": "Tela principal"
+          },
+          {
+            "id": "bolsillo",
+            "label": "Tela de los bolsillos"
+          }
+        ],
+        "zipper": true,
+        "collection": "mum-beauty",
+        "line": "mums-bag",
+        "name": "Bolsa para hospital o viaje del bebé",
+        "short": "Rectangular, con dos bolsillos exteriores.",
+        "description": "Bolsa de diseño rectangular con dos bolsillos exteriores de lado a lado, para tenerlo todo a mano el gran día: ropita, pañales y documentos.",
+        "price": 55,
+        "dims": [
+          [
+            "Medidas",
+            "45 × 30 × 20 cm"
+          ],
+          [
+            "Forma",
+            "Rectangular"
+          ],
+          [
+            "Bolsillos",
+            "2 exteriores, de lado a lado"
+          ],
+          [
+            "Cierre",
+            "Cremallera superior"
+          ]
+        ],
+        "shape": {
+          "type": "bag",
+          "w": 270,
+          "h": 180,
+          "handles": "short",
+          "pockets": "exterior"
+        },
+        "art": {
+          "src": "assets/img/articulos/mumsbag-hospital.jpg",
+          "w": 945,
+          "h": 1000,
+          "mask": true,
+          "mask2": true
+        },
+        "embroidery": false
+      },
+      {
+        "id": "woman-chaleco",
+        "bias": true,
+        "ribbon": [
+          "terciopelo",
+          "raso",
+          "espiga"
+        ],
+        "collection": "woman",
+        "line": "chalecos",
+        "name": "Chaleco Detallarte",
+        "short": "Acolchado, con lazos para cerrar.",
+        "description": "Chaleco acolchado cosido a mano, ribeteado y cerrado con lazos. Escríbenos y te contamos tallas y plazos.",
+        "price": 55,
+        "dims": [
+          [
+            "Tallas",
+            "XS a XL (a medida bajo consulta)"
+          ],
+          [
+            "Cierre",
+            "Lazos"
+          ],
+          [
+            "Acabado",
+            "Ribete a contraste"
+          ]
+        ],
+        "shape": {
+          "type": "vest"
+        },
+        "art": {
+          "src": "assets/img/articulos/woman-chaleco.jpg",
+          "w": 667,
+          "h": 1000,
+          "mask": true
+        },
+        "embroidery": false
+      },
+      {
+        "id": "woman-fajin",
+        "fabricList": "sash",
+        "slots": [
+          {
+            "id": "principal",
+            "label": "Tela de una cara"
+          },
+          {
+            "id": "segunda",
+            "label": "Tela de la otra cara"
+          }
+        ],
+        "ribbon": [
+          "terciopelo",
+          "raso",
+          "espiga"
+        ],
+        "collection": "woman",
+        "line": "fajines",
+        "name": "Fajín",
+        "short": "Para bodas, comuniones y celebraciones.",
+        "description": "Fajín de tela entallado que se ata a la espalda con cintas, para marcar la cintura y dar un toque especial a cualquier vestido. Hay dos modelos con diseños diferentes: Flor (con forma suave y punta) y Pico (con escote en pico). Es reversible: puedes poner una tela distinta en cada lado.",
+        "price": 25,
+        "dims": [
+          [
+            "Ancho",
+            "Hasta 14 cm en el centro"
+          ],
+          [
+            "Cierre",
+            "Cintas para atar"
+          ],
+          [
+            "Interior",
+            "Entretela"
+          ]
+        ],
+        "shape": {
+          "type": "sash"
+        },
+        "models": [
+          {
+            "id": "flor",
+            "name": "Modelo Flor",
+            "photo": "assets/img/productos/fajin-flor.jpg"
+          },
+          {
+            "id": "pico",
+            "name": "Modelo Pico",
+            "photo": "assets/img/productos/fajin-pico.jpg"
+          }
+        ],
+        "art": {
+          "src": "assets/img/articulos/woman-fajin.jpg",
+          "w": 800,
+          "h": 1000,
+          "mask": true
+        },
+        "embroidery": false
+      },
+      {
+        "id": "calm-neceser",
+        "zipper": true,
+        "ruffle": "optional",
+        "collection": "baby",
+        "line": "baby-calm",
+        "name": "Neceser básico para el bebé",
+        "short": "Básico, para los esenciales del bebé.",
+        "description": "Neceser básico con cremallera y forro impermeable para llevar los esenciales del bebé.",
+        "price": 20,
+        "dims": [
+          [
+            "Medidas",
+            "22 × 15 × 8 cm"
+          ],
+          [
+            "Cierre",
+            "Cremallera"
+          ],
+          [
+            "Forro",
+            "Impermeable"
+          ]
+        ],
+        "shape": {
+          "type": "pouch",
+          "w": 220,
+          "h": 150
+        },
+        "embroidery": false
+      },
+      {
+        "id": "calm-saco",
+        "slots": [
+          {
+            "id": "exterior",
+            "label": "Tela exterior"
+          },
+          {
+            "id": "interior",
+            "label": "Tela interior"
+          }
+        ],
+        "collection": "baby",
+        "line": "baby-calm",
+        "name": "Saco de capazo básico",
+        "short": "Básico, con lazos para cerrar.",
+        "description": "Saco de capazo acolchado de diseño básico que se cierra con lazos. Calentito y adaptable a la mayoría de capazos.",
+        "price": 75,
+        "dims": [
+          [
+            "Medidas",
+            "80 × 40 cm"
+          ],
+          [
+            "Cierre",
+            "Lazos"
+          ],
+          [
+            "Relleno",
+            "Guata 150 g"
+          ],
+          [
+            "Arneses",
+            "Aberturas de 5 puntos"
+          ]
+        ],
+        "shape": {
+          "type": "sleepbag"
+        },
+        "art": {
+          "src": "assets/img/productos/calm-saco-2.jpg",
+          "w": 516,
+          "h": 688
+        },
+        "embroidery": false
+      },
+      {
+        "id": "calm-bolso",
+        "zipper": true,
+        "handles": true,
+        "collection": "baby",
+        "line": "baby-calm",
+        "name": "Bolso para carro básico",
+        "short": "Básico, con bolsillos interiores.",
+        "description": "Bolso de carro de diseño básico con bolsillos interiores para biberón, chupete y toallitas.",
+        "price": 48,
+        "dims": [
+          [
+            "Medidas",
+            "40 × 30 × 12 cm"
+          ],
+          [
+            "Bolsillos",
+            "Interiores"
+          ],
+          [
+            "Enganches",
+            "Correas regulables"
+          ],
+          [
+            "Cierre",
+            "Cremallera"
+          ]
+        ],
+        "shape": {
+          "type": "bag",
+          "w": 240,
+          "h": 180,
+          "handles": "stroller"
+        },
+        "embroidery": false
+      },
+      {
+        "id": "bloom-neceser",
+        "slots": [
+          {
+            "id": "tela",
+            "label": "Tela"
+          },
+          {
+            "id": "volante",
+            "label": "Tela del volante"
+          }
+        ],
+        "zipper": true,
+        "collection": "baby",
+        "line": "baby-bloom",
+        "name": "Neceser plano con volantes",
+        "short": "Plano, con un volante delicado.",
+        "description": "Neceser plano rematado con volantes y forro impermeable.",
+        "price": 26,
+        "dims": [
+          [
+            "Medidas",
+            "24 × 16 cm"
+          ],
+          [
+            "Forma",
+            "Plano"
+          ],
+          [
+            "Detalle",
+            "Volantes"
+          ],
+          [
+            "Forro",
+            "Impermeable"
+          ]
+        ],
+        "shape": {
+          "type": "pouch",
+          "w": 240,
+          "h": 130,
+          "ruffle": true
+        },
+        "embroidery": false
+      },
+      {
+        "id": "bloom-saco",
+        "slots": [
+          {
+            "id": "exterior",
+            "label": "Tela exterior"
+          },
+          {
+            "id": "interior",
+            "label": "Tela interior"
+          },
+          {
+            "id": "volante",
+            "label": "Tela del volante"
+          }
+        ],
+        "collection": "baby",
+        "line": "baby-bloom",
+        "name": "Saco de capazo con volantes",
+        "short": "Como el Calm, con volantes.",
+        "description": "Saco de capazo como el Baby Calm, con lazos para cerrar, pero rematado con volantes.",
+        "price": 89,
+        "dims": [
+          [
+            "Medidas",
+            "80 × 40 cm"
+          ],
+          [
+            "Cierre",
+            "Lazos"
+          ],
+          [
+            "Detalle",
+            "Volantes"
+          ],
+          [
+            "Relleno",
+            "Guata 150 g"
+          ]
+        ],
+        "shape": {
+          "type": "sleepbag",
+          "ruffle": true
+        },
+        "embroidery": false,
+        "art": {
+          "src": "assets/img/productos/bloom-saco.jpg",
+          "w": 406,
+          "h": 542
+        }
+      },
+      {
+        "id": "bloom-bolso",
+        "slots": [
+          {
+            "id": "tela",
+            "label": "Tela"
+          },
+          {
+            "id": "volante",
+            "label": "Tela del volante y los lazos"
+          }
+        ],
+        "collection": "baby",
+        "line": "baby-bloom",
+        "name": "Bolso para carro con volantes y lazos",
+        "short": "Elegante, con bolsillos solo interiores.",
+        "description": "Bolso para carro de diseño elegante, con volantes, lazos para engancharlo y bolsillos solo interiores.",
+        "price": 58,
+        "dims": [
+          [
+            "Medidas",
+            "40 × 30 × 12 cm"
+          ],
+          [
+            "Detalle",
+            "Volantes"
+          ],
+          [
+            "Enganche",
+            "Lazos"
+          ],
+          [
+            "Bolsillos",
+            "Solo interiores"
+          ]
+        ],
+        "shape": {
+          "type": "bag",
+          "w": 240,
+          "h": 180,
+          "handles": "stroller",
+          "ruffle": true
+        },
+        "isNew": true,
+        "art": {
+          "src": "assets/img/articulos/bloom-bolso.jpg",
+          "w": 806,
+          "h": 842,
+          "mask": true,
+          "mask2": true
+        },
+        "embroidery": false
+      },
+      {
+        "id": "dream-neceser",
+        "zipper": true,
+        "ruffle": "optional",
+        "collection": "baby",
+        "line": "baby-dream",
+        "name": "Neceser grande para pañales y toallitas",
+        "short": "Grande, para pañales, toallitas y más.",
+        "description": "Neceser grande para pañales, toallitas, cremas y una muda.",
+        "price": 32,
+        "dims": [
+          [
+            "Medidas",
+            "30 × 20 × 15 cm"
+          ],
+          [
+            "Para",
+            "Pañales, toallitas y cremas"
+          ],
+          [
+            "Cierre",
+            "Cremallera"
+          ]
+        ],
+        "shape": {
+          "type": "pouch",
+          "w": 280,
+          "h": 180
+        },
+        "art": {
+          "src": "assets/img/productos/dream-neceser-2.jpg",
+          "w": 886,
+          "h": 590
+        },
+        "embroidery": false
+      },
+      {
+        "id": "dream-saco",
+        "slots": [
+          {
+            "id": "exterior",
+            "label": "Tela exterior"
+          },
+          {
+            "id": "interior",
+            "label": "Tela interior"
+          }
+        ],
+        "collection": "baby",
+        "line": "baby-dream",
+        "name": "Saco de capazo con capucha",
+        "short": "Capucha que se pone y se quita con botones.",
+        "description": "Saco de capazo acolchado con capucha que se pone y se quita con unos botones.",
+        "price": 95,
+        "dims": [
+          [
+            "Medidas",
+            "85 × 40 cm"
+          ],
+          [
+            "Capucha",
+            "Se pone y se quita con botones"
+          ],
+          [
+            "Relleno",
+            "Guata 200 g"
+          ],
+          [
+            "Arneses",
+            "Aberturas de 5 puntos"
+          ]
+        ],
+        "shape": {
+          "type": "sleepbag",
+          "hood": true
+        },
+        "embroidery": false
+      },
+      {
+        "id": "dream-bolso",
+        "zipper": true,
+        "handles": true,
+        "collection": "baby",
+        "line": "baby-dream",
+        "name": "Bolso para carro con bolsillos exteriores",
+        "short": "Bolsillos laterales con goma y bolsillos interiores.",
+        "description": "Bolso para carro con bolsillos exteriores laterales con goma y bolsillos interiores para tenerlo todo a mano.",
+        "price": 65,
+        "dims": [
+          [
+            "Medidas",
+            "42 × 32 × 14 cm"
+          ],
+          [
+            "Bolsillos",
+            "Exteriores laterales con goma + interiores"
+          ],
+          [
+            "Enganches",
+            "Asas al manillar"
+          ],
+          [
+            "Cierre",
+            "Cremallera"
+          ]
+        ],
+        "shape": {
+          "type": "bag",
+          "w": 250,
+          "h": 185,
+          "handles": "stroller",
+          "pockets": "exterior"
+        },
+        "art": {
+          "src": "assets/img/productos/dream-bolso-2.jpg",
+          "w": 608,
+          "h": 608
+        },
+        "embroidery": false
+      },
+      {
+        "id": "toalla-cloud",
+        "slots": [
+          {
+            "id": "capucha",
+            "label": "Tela de la capucha"
+          }
+        ],
+        "towel": true,
+        "bias": true,
+        "collection": "extras",
+        "line": "toallas",
+        "name": "Toalla Baby Cloud",
+        "short": "Con capucha y bies.",
+        "description": "Toalla de bebé con capucha y rematada con bies. Suave y muy absorbente.",
+        "price": 35,
+        "dims": [
+          [
+            "Medidas",
+            "80 × 80 cm"
+          ],
+          [
+            "Tejido",
+            "Rizo 100 % algodón"
+          ],
+          [
+            "Detalle",
+            "Capucha y bies"
+          ]
+        ],
+        "shape": {
+          "type": "towel",
+          "hood": true
+        },
+        "art": {
+          "src": "assets/img/articulos/toalla-cloud.jpg",
+          "w": 391,
+          "h": 858,
+          "mask": true,
+          "tints": [
+            "towel",
+            "bias"
+          ],
+          "emb": {
+            "x": 168,
+            "y": 150,
+            "size": 34,
+            "maxW": 100,
+            "rot": 0
+          }
+        },
+        "embroidery": "initials"
+      },
+      {
+        "id": "toalla-essential",
+        "slots": [],
+        "towel": true,
+        "bias": true,
+        "collection": "extras",
+        "line": "toallas",
+        "name": "Toalla Baby Essential",
+        "short": "Básica, sin capucha.",
+        "description": "Toalla de bebé básica, sin capucha.",
+        "price": 25,
+        "dims": [
+          [
+            "Medidas",
+            "70 × 70 cm"
+          ],
+          [
+            "Tejido",
+            "Rizo 100 % algodón"
+          ],
+          [
+            "Detalle",
+            "Sin capucha"
+          ]
+        ],
+        "shape": {
+          "type": "towel",
+          "bias": true
+        },
+        "embroidery": false,
+        "art": {
+          "src": "assets/img/productos/toalla-essential.jpg",
+          "w": 538,
+          "h": 538
+        }
+      },
+      {
+        "id": "babita-essential",
+        "slots": [
+          {
+            "id": "exterior",
+            "label": "Tela exterior"
+          }
+        ],
+        "towel": true,
+        "collection": "extras",
+        "line": "babitas",
+        "name": "Babitas Baby Essential",
+        "short": "De hombro, diseño rectangular.",
+        "description": "Seca babitas de hombro de diseño rectangular, con reverso de rizo absorbente.",
+        "price": 9,
+        "dims": [
+          [
+            "Medidas",
+            "40 × 22 cm"
+          ],
+          [
+            "Reverso",
+            "Rizo absorbente"
+          ]
+        ],
+        "shape": {
+          "type": "bib",
+          "rect": true
+        },
+        "embroidery": false,
+        "art": {
+          "src": "assets/img/productos/babita-essential.jpg",
+          "w": 534,
+          "h": 534
+        }
+      },
+      {
+        "id": "babita-bloom",
+        "slots": [
+          {
+            "id": "exterior",
+            "label": "Tela exterior"
+          }
+        ],
+        "towel": true,
+        "collection": "extras",
+        "line": "babitas",
+        "name": "Babitas Baby Bloom",
+        "short": "De hombro, con forma de cacahuete.",
+        "description": "Seca babitas de hombro con forma de cacahuete, con reverso de rizo absorbente.",
+        "price": 12,
+        "dims": [
+          [
+            "Medidas",
+            "40 × 22 cm"
+          ],
+          [
+            "Reverso",
+            "Rizo absorbente"
+          ]
+        ],
+        "shape": {
+          "type": "bib",
+          "peanut": true
+        },
+        "art": {
+          "src": "assets/img/articulos/babita-bloom.jpg",
+          "w": 727,
+          "h": 738,
+          "mask": true,
+          "tints": [
+            "towel"
+          ]
+        },
+        "embroidery": false
+      },
+      {
+        "id": "saquito-essential",
+        "slots": [
+          {
+            "id": "principal",
+            "label": "Tela principal"
+          },
+          {
+            "id": "segunda",
+            "label": "Tela de abajo y del fruncido"
+          }
+        ],
+        "ribbon": [
+          "terciopelo",
+          "raso",
+          "espiga"
+        ],
+        "collection": "extras",
+        "line": "saquitos",
+        "name": "Saquito Baby Essential",
+        "short": "Básico, con cuerdecita para cerrar.",
+        "description": "Saquito de dos telas combinadas, con cinta para cerrarlo.",
+        "price": 12,
+        "dims": [
+          [
+            "Medidas",
+            "25 × 30 cm"
+          ],
+          [
+            "Cierre",
+            "Cuerdecita"
+          ],
+          [
+            "Telas",
+            "Dos combinadas"
+          ]
+        ],
+        "shape": {
+          "type": "sack"
+        },
+        "art": {
+          "src": "assets/img/articulos/saquito-essential.jpg",
+          "w": 767,
+          "h": 841,
+          "mask": true,
+          "mask2": true,
+          "tints": [
+            "ribbon"
+          ],
+          "emb": {
+            "x": 430,
+            "y": 525,
+            "size": 58,
+            "maxW": 280,
+            "rot": -3
+          }
+        },
+        "embroidery": "initials"
+      },
+      {
+        "id": "saquito-dream",
+        "slots": [
+          {
+            "id": "principal",
+            "label": "Tela principal"
+          },
+          {
+            "id": "solapa",
+            "label": "Tela de la solapa"
+          }
+        ],
+        "collection": "extras",
+        "line": "saquitos",
+        "name": "Saquito Baby Dream",
+        "short": "Con solapa, combinando dos telas.",
+        "description": "Saquito con solapa que combina dos telas a tu elección.",
+        "price": 15,
+        "dims": [
+          [
+            "Medidas",
+            "25 × 30 cm"
+          ],
+          [
+            "Detalle",
+            "Solapa con broches"
+          ],
+          [
+            "Telas",
+            "Dos combinadas"
+          ]
+        ],
+        "shape": {
+          "type": "envelope",
+          "twoTone": true
+        },
+        "art": {
+          "src": "assets/img/articulos/saquito-dream.jpg",
+          "w": 773,
+          "h": 731,
+          "mask": true,
+          "mask2": true,
+          "emb": {
+            "x": 394,
+            "y": 470,
+            "size": 62,
+            "maxW": 300,
+            "rot": 0
+          }
+        },
+        "embroidery": "initials"
+      },
+      {
+        "id": "saquito-bloom",
+        "slots": [
+          {
+            "id": "tela",
+            "label": "Tela del saquito"
+          },
+          {
+            "id": "solapa",
+            "label": "Tela de la solapa y el volante"
+          }
+        ],
+        "collection": "extras",
+        "line": "saquitos",
+        "name": "Saquito Baby Bloom",
+        "short": "Con solapa y volantes en la solapa.",
+        "description": "Saquito para las mudas con solapa rematada con volantes y cierre de broches. Eliges la tela del saquito y la de la solapa con el volante.",
+        "price": 14,
+        "dims": [
+          [
+            "Medidas",
+            "25 × 30 cm"
+          ],
+          [
+            "Detalle",
+            "Volantes en la solapa"
+          ],
+          [
+            "Cierre",
+            "Solapa"
+          ]
+        ],
+        "shape": {
+          "type": "envelope",
+          "ruffle": true
+        },
+        "art": {
+          "src": "assets/img/productos/saquito-bloom.jpg",
+          "w": 1000,
+          "h": 945
+        },
+        "embroidery": "initials"
+      },
+      {
+        "id": "cambiador-essential",
+        "slots": [
+          {
+            "id": "exterior",
+            "label": "Tela exterior"
+          }
+        ],
+        "collection": "extras",
+        "line": "cambiadores",
+        "name": "Cambiador Baby Essential",
+        "short": "Diseño básico rectangular.",
+        "description": "Cambiador acolchado de diseño básico rectangular.",
+        "price": 28,
+        "dims": [
+          [
+            "Medidas",
+            "70 × 50 cm"
+          ],
+          [
+            "Forma",
+            "Rectangular"
+          ],
+          [
+            "Interior",
+            "Rizo impermeable"
+          ],
+          [
+            "Cierre",
+            "Cinta a elegir"
+          ]
+        ],
+        "shape": {
+          "type": "changer"
+        },
+        "embroidery": false,
+        "art": {
+          "src": "assets/img/productos/cambiador-essential.jpg",
+          "w": 546,
+          "h": 728
+        },
+        "realPhotos": [
+          "assets/img/productos/cambiador-essential.jpg",
+          "assets/img/productos/cambiador-essential-interior.jpg"
+        ]
+      },
+      {
+        "id": "cambiador-dream",
+        "slots": [
+          {
+            "id": "exterior",
+            "label": "Tela exterior"
+          }
+        ],
+        "towel": true,
+        "notesHint": "Puedes personalizarlo con algún detalle: cuéntanoslo en las notas y lo hablamos por WhatsApp o email.",
+        "collection": "extras",
+        "line": "cambiadores",
+        "name": "Cambiador Baby Dream",
+        "short": "Forma diferente y toalla intercambiable.",
+        "description": "Cambiador de forma diferente con toalla de rizo intercambiable, que se quita con botones para lavarla por separado.",
+        "price": 36,
+        "dims": [
+          [
+            "Medidas",
+            "70 × 50 cm"
+          ],
+          [
+            "Detalle",
+            "Toalla intercambiable"
+          ],
+          [
+            "Interior",
+            "Rizo impermeable"
+          ],
+          [
+            "Cierre",
+            "Cinta a elegir"
+          ]
+        ],
+        "shape": {
+          "type": "changer",
+          "towel": true
+        },
+        "embroidery": false,
+        "art": {
+          "src": "assets/img/productos/cambiador-dream.jpg",
+          "w": 526,
+          "h": 702
+        },
+        "realPhotos": [
+          "assets/img/productos/cambiador-dream.jpg",
+          "assets/img/productos/cambiador-dream-interior.jpg"
+        ]
+      },
+      {
+        "id": "cambiador-bloom",
+        "slots": [
+          {
+            "id": "exterior",
+            "label": "Tela exterior"
+          },
+          {
+            "id": "volante",
+            "label": "Tela del volante"
+          }
+        ],
+        "collection": "extras",
+        "line": "cambiadores",
+        "name": "Cambiador Baby Bloom",
+        "short": "Volantes en la solapa y forma diferente.",
+        "description": "Cambiador con volantes en la solapa y una forma diferente.",
+        "price": 42,
+        "dims": [
+          [
+            "Medidas abierto",
+            "60 × 40 cm"
+          ],
+          [
+            "Detalle",
+            "Volantes en la solapa"
+          ],
+          [
+            "Interior",
+            "Rizo impermeable"
+          ],
+          [
+            "Cierre",
+            "Cinta a elegir"
+          ]
+        ],
+        "shape": {
+          "type": "changer",
+          "portable": true,
+          "ruffle": true
+        },
+        "embroidery": false,
+        "art": {
+          "src": "assets/img/productos/cambiador-bloom.jpg",
+          "w": 592,
+          "h": 788
+        },
+        "realPhotos": [
+          "assets/img/productos/cambiador-bloom.jpg",
+          "assets/img/productos/cambiador-bloom-interior.jpg"
+        ]
+      },
+      {
+        "id": "funda-essential",
+        "ruffle": "optional",
+        "collection": "special",
+        "line": "fundas",
+        "name": "Funda Essential",
+        "short": "Básica con solapa.",
+        "description": "Funda de tela para libro o misal con solapas interiores.",
+        "price": 22,
+        "dims": [
+          [
+            "Medidas",
+            "A medida (hasta 22 × 15 cm)"
+          ],
+          [
+            "Detalle",
+            "Solapa interior"
+          ],
+          [
+            "Interior",
+            "Entretela"
+          ]
+        ],
+        "shape": {
+          "type": "book",
+          "flap": true
+        },
+        "art": {
+          "src": "assets/img/articulos/funda-essential.jpg",
+          "w": 1000,
+          "h": 993,
+          "mask": true,
+          "faces": [
+            {
+              "m": [
+                0.978,
+                0.214,
+                -0.214,
+                0.978
+              ]
+            }
+          ]
+        },
+        "embroidery": false
+      },
+      {
+        "id": "funda-soul",
+        "slots": [
+          {
+            "id": "principal",
+            "label": "Tela principal"
+          },
+          {
+            "id": "bolsillo",
+            "label": "Tela del bolsillo"
+          }
+        ],
+        "ribbon": [
+          "terciopelo",
+          "raso",
+          "espiga"
+        ],
+        "ruffle": "optional",
+        "collection": "special",
+        "line": "fundas",
+        "name": "Funda Soul",
+        "short": "Bolsillo exterior y cierre de clip o lazo.",
+        "description": "Funda con bolsillo exterior para estampas o recordatorios y cierre de clip o lazo.",
+        "price": 28,
+        "dims": [
+          [
+            "Medidas",
+            "A medida (hasta 22 × 15 cm)"
+          ],
+          [
+            "Detalle",
+            "Bolsillo exterior"
+          ],
+          [
+            "Cierre",
+            "Clip o lazo"
+          ]
+        ],
+        "shape": {
+          "type": "book",
+          "pocket": true,
+          "bow": true
+        },
+        "art": {
+          "src": "assets/img/productos/funda-soul-3.jpg",
+          "w": 480,
+          "h": 720
+        },
+        "embroidery": false
+      },
+      {
+        "id": "funda-grace",
+        "ruffle": "optional",
+        "collection": "special",
+        "line": "fundas",
+        "name": "Funda Grace",
+        "short": "Con compartimentos.",
+        "description": "Funda con compartimentos interiores para bolígrafo, rosario y tarjetas.",
+        "price": 32,
+        "dims": [
+          [
+            "Medidas",
+            "A medida (hasta 22 × 15 cm)"
+          ],
+          [
+            "Interior",
+            "Portabolígrafo + 2 compartimentos"
+          ],
+          [
+            "Cierre",
+            "Cinta elástica"
+          ]
+        ],
+        "shape": {
+          "type": "book",
+          "compartments": true
+        },
+        "embroidery": false
+      },
+      {
+        "id": "cruz-grande",
+        "collection": "special",
+        "line": "cruces",
+        "name": "Cruz grande para cuna o carro",
+        "short": "Para la cuna, con opción de bordado.",
+        "description": "Cruz acolchada de tela para colgar en la cuna o el carro. Eliges la tela, la cinta para colgarla (terciopelo o raso) y, si quieres, bordamos a mano las iniciales o el nombre.",
+        "price": 15,
+        "dims": [
+          [
+            "Medidas",
+            "30 × 22 cm"
+          ],
+          [
+            "Relleno",
+            "Fibra hipoalergénica"
+          ],
+          [
+            "Colgador",
+            "Cinta de terciopelo o raso"
+          ]
+        ],
+        "shape": {
+          "type": "cross",
+          "large": true
+        },
+        "ribbon": [
+          "terciopelo",
+          "raso",
+          "espiga"
+        ],
+        "art": {
+          "src": "assets/img/productos/cruz-grande.jpg",
+          "w": 604,
+          "h": 830
+        },
+        "embroidery": "flat",
+        "embPrice": 5,
+        "embMax": 20
+      },
+      {
+        "id": "cruz-bautizo",
+        "collection": "special",
+        "line": "cruces",
+        "name": "Cruces para bautizo o comunión",
+        "short": "Detalle para invitados, en packs de 6.",
+        "description": "Pequeñas cruces de tela, perfectas como detalle para invitados. Se venden en packs de 6: elige cuántos packs necesitas, la tela, el color de la cinta y, si las quieres bordadas, el color del bordado.",
+        "price": 35,
+        "packOf": 6,
+        "dims": [
+          [
+            "Medidas",
+            "10 × 7 cm"
+          ],
+          [
+            "Relleno",
+            "Fibra"
+          ],
+          [
+            "Venta",
+            "Packs de 6 cruces"
+          ]
+        ],
+        "shape": {
+          "type": "cross"
+        },
+        "ribbon": [
+          "terciopelo",
+          "raso",
+          "espiga"
+        ],
+        "art": {
+          "src": "assets/img/productos/cruz-bautizo.jpg",
+          "w": 606,
+          "h": 737
+        },
+        "embroidery": "flat",
+        "embPrice": 15,
+        "embMax": 160
+      },
+      {
+        "id": "porta-anillos",
+        "collection": "special",
+        "line": "bordados",
+        "name": "Porta anillos para boda",
+        "short": "Bordado a mano en bastidor.",
+        "description": "Porta alianzas en bastidor de madera, bordado a mano con vuestros nombres, la fecha del enlace y, si queréis, una frase especial, en los colores que elijáis. Las alianzas se atan con un lazo.",
+        "price": 65,
+        "priceNote": "Sujeto a personalización",
+        "dims": [
+          [
+            "Tamaño",
+            "Bastidor de 20 cm (madera)"
+          ],
+          [
+            "Bordado",
+            "Nombres, fecha y frase, a mano"
+          ],
+          [
+            "Alianzas",
+            "Atadas con lazo"
+          ]
+        ],
+        "shape": {
+          "type": "hoop"
+        },
+        "fixedFabric": true,
+        "embLabel": "Nombres y fecha del enlace",
+        "embPlaceholder": "Ej. Pablo & Judit · 06.12.2025 · «El amor nunca deja de ser»",
+        "embSample": "Pablo & Judit",
+        "noPreview": true,
+        "maxThreads": 3,
+        "art": {
+          "src": "assets/img/productos/porta-anillos-2.jpg",
+          "w": 900,
+          "h": 1200
+        },
+        "embroidery": "custom"
+      },
+      {
+        "id": "saquito-arras",
+        "collection": "special",
+        "line": "bordados",
+        "name": "Saquito para arras",
+        "short": "Bordado a mano.",
+        "description": "Saquito para guardar las arras. Se bordan a mano las iniciales y algún detalle; tú eliges hasta 3 colores para el bordado y el color de la cinta.",
+        "price": 30,
+        "dims": [
+          [
+            "Medidas",
+            "10 × 15 cm aprox."
+          ],
+          [
+            "Cierre",
+            "Cinta de raso"
+          ],
+          [
+            "Bordado",
+            "Iniciales y detalle, a mano"
+          ]
+        ],
+        "shape": {
+          "type": "sack",
+          "small": true,
+          "coins": true
+        },
+        "fixedFabric": true,
+        "embLabel": "Iniciales",
+        "embPlaceholder": "Ej. J & B",
+        "embSample": "J & B",
+        "noPreview": true,
+        "maxThreads": 3,
+        "ribbon": [
+          "terciopelo",
+          "raso",
+          "espiga"
+        ],
+        "art": {
+          "src": "assets/img/productos/saquito-arras.jpg",
+          "w": 900,
+          "h": 1200
+        },
+        "embroidery": "custom"
+      },
+      {
+        "id": "nombre-bebe",
+        "collection": "special",
+        "line": "bordados",
+        "name": "Nombre de bebé bordado",
+        "short": "Nombre y fecha bordados a mano en bastidor.",
+        "description": "Nombre del bebé y la fecha que quieras, bordados a mano sobre una tela especial para bordado y presentados en bastidor de madera listo para colgar. Tú eliges el texto y hasta 3 colores. Si quieres algo especial, como un dibujo, cuéntanoslo en las notas del encargo.",
+        "price": 50,
+        "priceNote": "Sujeto a personalización",
+        "dims": [
+          [
+            "Tamaño",
+            "Bastidor de 20 cm (madera)"
+          ],
+          [
+            "Bordado",
+            "A mano, hasta 3 colores"
+          ],
+          [
+            "Tela",
+            "Especial para bordado"
+          ]
+        ],
+        "shape": {
+          "type": "hoop"
+        },
+        "fixedFabric": true,
+        "embLabel": "Nombre y fecha",
+        "embPlaceholder": "Ej. Claudia · 18 noviembre 2022",
+        "embSample": "Claudia",
+        "noPreview": true,
+        "maxThreads": 3,
+        "art": {
+          "src": "assets/img/productos/nombre-bebe-martina.jpg",
+          "w": 1200,
+          "h": 1200
+        },
+        "embroidery": "custom"
+      }
+    ]
+  },
+  "i18n": {
+    "ui": {
+      "Mucho más que comprar": "Much more than shopping",
+      "¡Te damos la bienvenida a Detallarte!": "Welcome to Detallarte!",
+      "Disfruta de un {pct} % de descuento en tu primer pedido.": "Enjoy {pct}% off your first order.",
+      "En compras superiores a {min}": "On orders over {min}",
+      "Combina dos o más piezas de nuestras colecciones y consigue un {pct} % de descuento.": "Combine two or more pieces from our collections and get {pct}% off.",
+      "Mucho más que comprar, formar parte de Detallarte.": "Much more than shopping: being part of Detallarte.",
+      "Acceso anticipado a nuevas colecciones.": "Early access to new collections.",
+      "Detalles sorpresa en tus pedidos.": "Surprise gifts in your orders.",
+      "Descuentos exclusivos en campañas especiales.": "Exclusive discounts in special campaigns.",
+      "Los descuentos no son acumulables.": "Discounts cannot be combined.",
+      "Telas, volantes, cintas y bordado, con vista previa al momento.": "Fabrics, ruffles, ribbons and embroidery, with an instant preview.",
+      "¿Primera compra de más de {min}? Tienes un {first} % de descuento (no acumulable con el del pack). Se aplica solo al hacer el encargo: te reconocemos por tu email o teléfono.": "First order over {min}? You get {first}% off (cannot be combined with the bundle discount). It's applied automatically when you order: we recognise you by your email or phone.",
+      "¡Es tu primera compra! El {pct} % de bienvenida se aplica en pedidos de más de {min}.": "It's your first order! The {pct}% welcome discount applies to orders over {min}.",
+      "Eres del Club Detallarte. ¡Gracias por volver!": "You're a Detallarte Club member. Thanks for coming back!",
+      "10 % de descuento en tu primera compra": "10% off your first order",
+      "Exterior": "Outside",
+      "Interior": "Inside",
+      "Tela de una cara": "Fabric for one side",
+      "Tela de la otra cara": "Fabric for the other side",
+      "Color de las asas": "Handle colour",
+      "Tela del remate": "End panel fabric",
+      "Tela del saquito": "Bag fabric",
+      "Tela de la solapa y el volante": "Flap and ruffle fabric",
+      "Pide tu idea": "Request your own idea",
+      "Cuéntanos lo que imaginas": "Tell us what you have in mind",
+      "¿Tienes una idea propia?": "Have an idea of your own?",
+      "Además de personalizar nuestras piezas, puedes pedirnos algo que hayas imaginado tú. Cuéntanos qué quieres y lo valoramos para decirte si es posible.": "Besides personalising our pieces, you can ask us for something you have imagined. Tell us what you want and we'll let you know if it's possible.",
+      "Vista": "View",
+      "Tu diseño": "Your design",
+      "Foto real": "Real photo",
+      "Dibujo orientativo con tus telas y detalles. Cada pieza es única: la colocación del estampado y del bordado puede variar.": "Illustrative drawing with your fabrics and details. Each piece is unique: the placement of the print and embroidery may vary.",
+      "El modelo": "The model",
+      "{n} diseños diferentes": "{n} different designs",
+      "Modelo": "Model",
+      "Modelo Flor": "Flower model",
+      "Modelo Pico": "Peak model",
+      "¿Quieres algo distinto?": "Want something different?",
+      "Toca una tela para verla en el dibujo": "Tap a fabric to see it in the drawing",
+      "Describe con detalle lo que te gustaría: qué pieza, para qué, medidas, telas o colores, si lleva bordado… Lo valoramos y te respondemos para decirte si es posible y su precio.": "Describe in detail what you would like: which piece, what for, sizes, fabrics or colours, embroidery… We'll look at it and reply to tell you whether it's possible and its price.",
+      "Tipo de pieza": "Type of piece",
+      "Bolso o neceser": "Bag or pouch",
+      "Para el bebé": "For the baby",
+      "Para mujer": "For women",
+      "Boda, bautizo o comunión": "Wedding, christening or communion",
+      "Bordado": "Embroidery",
+      "Otra cosa": "Something else",
+      "¿Qué te gustaría exactamente?": "What exactly would you like?",
+      "Ej. Un neceser para la bolsa del hospital con dos bolsillos, en lino con volante de flores y el nombre bordado…": "E.g. A pouch for the hospital bag with two pockets, in linen with a floral ruffle and the name embroidered…",
+      "Medidas, telas o colores (opcional)": "Sizes, fabrics or colours (optional)",
+      "¿Para cuándo lo necesitas? (opcional)": "When do you need it? (optional)",
+      "Si tienes fotos de referencia, envíanoslas después respondiendo a nuestro email o por Instagram.": "If you have reference photos, send them afterwards by replying to our email or on Instagram.",
+      "Acepto que Detallarte use mis datos para responder a mi idea.": "I agree that Detallarte may use my data to reply about my idea.",
+      "Enviar mi idea": "Send my idea",
+      "Cuéntanos un poco más sobre tu idea.": "Tell us a little more about your idea.",
+      "¡Idea recibida!": "Idea received!",
+      "Se ha abierto tu programa de correo con la idea: envíalo para que nos llegue.": "Your email app has opened with your idea: send it so it reaches us.",
+      "Gracias por contárnosla. La valoramos y te escribimos para decirte si es posible.": "Thanks for sharing it. We'll look at it and write to let you know if it's possible.",
+      "Cerrar": "Close",
+      "Elige cada tela de la pieza": "Choose each fabric of the piece",
+      "Añadir volantes (+{price})": "Add ruffles (+{price})",
+      "Tela del volante": "Ruffle fabric",
+      "Los colores": "The colours",
+      "Terciopelo, raso o cinta espiga, en el color que quieras": "Velvet, satin or herringbone tape, in the colour you like",
+      "con volantes": "with ruffles",
+      "volantes": "ruffles",
+      "Volantes": "Ruffles",
+      "Elige también: {slot}.": "Also choose: {slot}.",
+      "Sí (+{price})": "Yes (+{price})",
+      "No": "No",
+      "Color de la toalla": "Towel colour",
+      "Color del bies": "Bias binding colour",
+      "Cremallera": "Zip",
+      "cursor": "puller",
+      "Color de la cremallera": "Zip colour",
+      "Cursor de la cremallera": "Zip puller",
+      "Cinta espiga": "Herringbone tape",
+      "Tela": "Fabric",
+      "Tela exterior": "Outer fabric",
+      "Tela interior": "Inner fabric",
+      "Tela principal": "Main fabric",
+      "Tela del bolsillo": "Pocket fabric",
+      "Tela de los bolsillos": "Pockets fabric",
+      "Tela de la capucha": "Hood fabric",
+      "Tela de abajo y del fruncido": "Bottom and gathered top fabric",
+      "Tela de la solapa": "Flap fabric",
+      "Tela del volante y los lazos": "Ruffle and ties fabric",
+      "Puedes personalizarlo con algún detalle: cuéntanoslo en las notas y lo hablamos por WhatsApp o email.": "You can personalise it with a little detail: tell us in the notes and we'll talk it over by WhatsApp or email.",
+      "pack de {n}": "pack of {n}",
+      "{pct} % de descuento en packs en vez del {base} %.": "{pct}% off bundles instead of {base}%.",
+      "A partir de la segunda compra (pedido mínimo de {min} en la primera).": "From your second order (minimum {min} on the first).",
+      "Invita a una amiga al Club Detallarte y te llevas un {pct} % de descuento en tu siguiente compra.": "Invite a friend to the Detallarte Club and get {pct}% off your next order.",
+      "Bordado a mano · +{price} por pack. Si cada cruz lleva un nombre distinto, escríbelos separados por comas.": "Hand embroidery · +{price} per pack. If each cross has a different name, separate them with commas.",
+      "Bordado a mano · +{price}, ya sean iniciales o nombre.": "Hand embroidery · +{price}, initials or a name.",
+      "Material": "Material",
+      "Material de la cinta": "Ribbon material",
+      "Color de la cinta": "Ribbon colour",
+      "Foto real del artículo. Todo se borda a mano, así que cada pieza es única.": "Real photo of the piece. Everything is embroidered by hand, so each piece is unique.",
+      "Elige hasta {n} colores. El bordado está incluido en el precio y se hace sobre una tela especial para bordar.": "Choose up to {n} colours. The embroidery is included in the price and done on a special embroidery fabric.",
+      "Iniciales o nombre a mano · +{price}": "Initials or name by hand · +{price}",
+      "Añadir bordado a mano": "Add hand embroidery",
+      "Nombres o iniciales": "Names or initials",
+      "Iniciales o nombre": "Initials or name",
+      "Ej. Lucía, Mateo, Javier…": "E.g. Lucía, Mateo, Javier…",
+      "Ej. Lucía o LMG": "E.g. Lucía or LMG",
+      "Color del bordado": "Embroidery colour",
+      "La cinta": "The ribbon",
+      "Terciopelo o raso, en el color que quieras": "Velvet or satin, in the colour you like",
+      "Elige el color": "Choose the colour",
+      "Número de packs": "Number of packs",
+      "Elige una tela y la verás en grande": "Choose a fabric to see it up close",
+      "{q} × {n} = {total} cruces": "{q} × {n} = {total} crosses",
+      "cinta": "ribbon",
+      "Toca una tela para verla en grande": "Tap a fabric to see it up close",
+      "Puedes elegir hasta {n} colores.": "You can choose up to {n} colours.",
+      "Escribe las iniciales o el nombre, o desactiva el bordado.": "Type the initials or the name, or turn off the embroidery.",
+      "Por invitar a una amiga": "For inviting a friend",
+      "Cinta": "Ribbon",
+      "\"{text}\" · a mano · hilo {thread}": "\"{text}\" · by hand · {thread} thread",
+      "Packs": "Packs",
+      "{q} × {n} cruces": "{q} × {n} crosses",
+      "Gracias por invitar a una amiga: tienes un {pct} % de descuento en este encargo.": "Thanks for inviting a friend: you get {pct}% off this order.",
+      "¿Te ha invitado una amiga? Escribe su email o teléfono (opcional)": "Did a friend invite you? Enter her email or phone (optional)",
+      "Raso": "Satin",
+      "Terciopelo": "Velvet",
+      "Sujeto a personalización": "Subject to personalisation",
+      "Iniciales": "Initials",
+      "ARTÍCULO MÁS VISITADO · ARTÍCULO MÁS VISITADO ·": "MOST VISITED PIECE · MOST VISITED PIECE · ",
+      "El más visitado": "Most visited",
+      "Diseño propio · Hecho a mano": "Our own designs · Handmade",
+      "Complementos, accesorios y detalles personalizados para mujeres, mamás, bebés y ocasiones especiales.": "Personalised accessories and details for women, mums, babies and special occasions.",
+      "Nuestras colecciones": "Our collections",
+      "Fotos del taller: telas y piezas hechas a mano": "Studio photos: fabrics and handmade pieces",
+      "Desde el taller": "From the studio",
+      "Te damos la bienvenida con un {pct} % de descuento en tu primer encargo, sea del importe que sea.": "We welcome you with {pct}% off your first order, whatever the amount.",
+      "Si tu primera compra es de al menos {min}, entras en el club: desde tu siguiente encargo tus packs tienen un {pct} % de descuento en vez del {base} %.": "If your first order is at least {min}, you join the club: from your next order your bundles get {pct}% off instead of {base}%.",
+      "Se aplica solo: te reconocemos por tu email o teléfono al hacer el encargo.": "Applied automatically: we recognise you by your email or phone when you order.",
+      "Elige una tela y la verás en la pieza": "Choose a fabric to see it on the piece",
+      "Toca una tela para verla en la foto": "Tap a fabric to see it in the photo",
+      "Elige primero la tela.": "Choose the fabric first.",
+      "¿Primera compra? Tienes un {first} % de descuento. ¿Eres del Club? Tu pack tiene un {club} %. Se aplican solos al hacer el encargo: te reconocemos por tu email o teléfono.": "First order? You get {first}% off. Club member? Your bundle gets {club}% off. Both are applied automatically when you order: we recognise you by your email or phone.",
+      "¡Es tu primera compra! Te aplicamos un {pct} % de bienvenida.": "It's your first order! You get a {pct}% welcome discount.",
+      "Eres del Club Detallarte: tu pack tiene un {pct} % de descuento.": "You're a Detallarte Club member: your bundle gets {pct}% off.",
+      "Con tu email y teléfono reconocemos si es tu primera compra o si eres del Club, y te aplicamos el descuento solo.": "With your email and phone we recognise whether it's your first order or you're a Club member, and apply the discount automatically.",
+      "Acepto que Detallarte use mis datos para gestionar este encargo y aplicar las ventajas del Club.": "I agree that Detallarte may use my data to manage this order and apply the Club benefits.",
+      "{pct} % sobre el total del encargo": "{pct}% off the order total",
+      "El taller de Detallarte": "The Detallarte studio",
+      "Diseño propio · Hecho para ti": "Our own designs · Made for you",
+      "Más que un detalle": "More than a detail",
+      "una forma de crear": "a way of creating",
+      "En Detallarte diseñamos piezas con identidad propia, cuidando cada elección y cada acabado. Personaliza, combina y participa en el proceso para crear algo único, hecho a tu gusto y con nuestra esencia.": "At Detallarte we design pieces with their own identity, caring for every choice and every finish. Personalise, combine and take part in the process to create something unique, made to your taste and with our essence.",
+      "Personaliza el tuyo": "Personalise yours",
+      "Nuestra esencia": "Our essence",
+      "Diseño propio, creado para ti.": "Our own design, created for you.",
+      "Detallarte nace de una ilusión familiar: crear piezas especiales que combinan diseño, calidad y personalidad.": "Detallarte was born from a family dream: creating special pieces that combine design, quality and personality.",
+      "Diseñamos y elaboramos cada producto cuidando cada detalle, apostando por una producción cercana y una forma propia de entender la personalización.": "We design and make every product with care for every detail, committed to local production and our own way of understanding personalisation.",
+      "Queremos que formes parte del proceso, que elijas, combines y aportes tu toque personal para convertir cada creación en algo único.": "We want you to be part of the process: to choose, combine and add your personal touch to turn each creation into something unique.",
+      "Porque en Detallarte no solo creamos productos, damos forma a tus ideas.": "Because at Detallarte we don't just make products, we shape your ideas.",
+      "Entras en el club al hacer una compra de al menos {min}. Desde entonces tus packs tienen un {pct} % de descuento en vez del {base} %.": "You join the club after an order of at least {min}. From then on your bundles get {pct}% off instead of {base}%.",
+      "Invita a una amiga y te regalamos un {pct} % extra en tu siguiente compra.": "Invite a friend and get an extra {pct}% off your next order.",
+      "Quiero ser del Club": "I want to join the Club",
+      "Combina 2 o más piezas de cualquier colección y te descontamos un {pct} % del total del encargo.": "Combine 2 or more pieces from any collection and get {pct}% off your order total.",
+      "Telas escogidas una a una. Sujetas a disponibilidad.": "Fabrics chosen one by one. Subject to availability.",
+      "Personalizado, sin coste adicional": "Personalised, at no extra cost",
+      "Colores del bordado": "Embroidery colours",
+      "Elige uno o varios colores. El bordado está incluido en el precio y se hace sobre una tela especial para bordar.": "Choose one or more colours. The embroidery is included in the price and is stitched on a special embroidery fabric.",
+      "Tela especial para bordado": "Special embroidery fabric",
+      "Escribe el texto que quieres bordar.": "Write the text you'd like embroidered.",
+      "Bordado personalizado": "Personalised embroidery",
+      "¿Te ha invitado una amiga? Escribe su nombre o email (opcional)": "Were you invited by a friend? Write her name or email (optional)",
+      "Hemos recibido tu solicitud. Si ya has hecho una compra de al menos {min}, te confirmaremos tu alta en el Club por email.": "We've received your request. If you've already placed an order of at least {min}, we'll confirm your Club membership by email.",
+      "Diseño propio y creación artesanal de complementos, accesorios y detalles personalizados para mujeres, mamás, bebés y ocasiones especiales. Piezas únicas, elaboradas con cuidado y pensadas para dar forma a tus ideas y hacerlas tuyas.": "Our own designs and handmade accessories and personalised details for women, mums, babies and special occasions. Unique pieces, carefully made and designed to shape your ideas and make them yours.",
+      "Texto del bordado": "Embroidery text",
+      "Nombres y fecha del enlace": "Names and wedding date",
+      "Ej. Pablo & Judit · 06.12.2025 · «El amor nunca deja de ser»": "E.g. Pablo & Judit · 06.12.2025 · “Love never fails”",
+      "Ej. J & B": "E.g. J & B",
+      "Nombre y fecha": "Name and date",
+      "Ej. Claudia · 18 noviembre 2022": "E.g. Claudia · 18 November 2022",
+      "{pct} % en packs en vez del {base} %": "{pct}% on bundles instead of {base}%",
+      "Bordable": "Can be embroidered",
+      "Bolso para carro Detallarte": "Detallarte stroller bag",
+      "Bolso para carro con volantes y lazos, cosido a mano": "Stroller bag with ruffles and bows, sewn by hand",
+      "Nombre de bebé bordado a mano en bastidor": "Baby name hand-embroidered in a hoop",
+      "HECHO A MANO · DETALLARTE STUDIO · HECHO A MANO · DETALLARTE STUDIO ·": "HANDMADE · DETALLARTE STUDIO · HANDMADE · DETALLARTE STUDIO ·",
+      "Cosido a mano": "Sewn by hand",
+      "pensado para durar": "made to last",
+      "Neceseres, sacos y bolsos para bebés, mamás y días especiales. Elige la tela, pide el bordado en las piezas que lo llevan y crea tu pack con descuento.": "Pouches, footmuffs and bags for babies, mums and special days. Choose the fabric, add embroidery on the pieces that offer it and build your discounted bundle.",
+      "Detalles que se quedan": "Details that stay with you",
+      "Bienvenida": "Welcome",
+      "Somos Detallarte": "We are Detallarte",
+      "Costura artesanal": "Handmade sewing",
+      "Cortamos, cosemos y bordamos cada pieza a mano, en tiradas cortas de telas escogidas una a una. Si una tela gusta mucho, intentamos reponerla.": "We cut, sew and embroider every piece by hand, in short runs of fabrics chosen one by one. If a fabric is a favourite, we try to restock it.",
+      "Primera compra": "First order",
+      "Te damos la bienvenida con un {pct} % de descuento en tu primer encargo.": "We welcome you with {pct}% off your first order.",
+      "Únete al club y tus packs tendrán un {pct} % de descuento en vez del {base} %.": "Join the club and your bundles get {pct}% off instead of {base}%.",
+      "Ya eres del Club": "You're a Club member",
+      "Unirme al Club": "Join the Club",
+      "Telas escogidas una a una. Algunas se agotan, pero si una gusta mucho, la reponemos.": "Fabrics chosen one by one. Some sell out, but if one is a favourite, we restock it.",
+      "Fotos reales": "Real photos",
+      "Ver foto real {n} de {total}": "View real photo {n} of {total}",
+      "Pieza hecha en el taller. La tuya se cose con la tela que elijas.": "A piece made in our studio. Yours is sewn in the fabric you choose.",
+      "Esta pieza no lleva bordado: el bordado está disponible en artículos seleccionados.": "This piece is not embroidered: embroidery is available on selected items.",
+      "Descuento pack Club": "Club bundle discount",
+      "Soy del Club Detallarte": "I'm a Detallarte Club member",
+      "Es mi primera compra": "This is my first order",
+      "{pct} % de descuento de bienvenida": "{pct}% welcome discount",
+      "Gastos de envío y plazos de confección se confirman por email según disponibilidad de telas. Los descuentos de Club y primera compra se comprueban al confirmar tu encargo.": "Shipping costs and making times are confirmed by email depending on fabric availability. Club and first-order discounts are checked when we confirm your order.",
+      "(incluye −{amount} de descuento)": "(includes −{amount} discount)",
+      "Quiero unirme al Club Detallarte ({pct} % en mis packs).": "I'd like to join the Detallarte Club ({pct}% off my bundles).",
+      "Últimas publicaciones": "Latest posts",
+      "{n} me gusta": "{n} likes",
+      "{n} comentarios": "{n} comments",
+      "Acepto que Detallarte use estos datos para gestionar mi alta en el Club.": "I agree that Detallarte may use this data to manage my Club membership.",
+      "¡Bienvenida al Club, {name}!": "Welcome to the Club, {name}!",
+      "Desde ahora tus packs tienen un {pct} % de descuento. Lo confirmaremos al responder a tu encargo.": "From now on your bundles get {pct}% off. We'll confirm it when we reply to your order.",
+      "Seguir mirando": "Keep browsing",
+      "{name}: foto real {n} de {total}": "{name}: real photo {n} of {total}",
+      "Foto anterior": "Previous photo",
+      "Foto siguiente": "Next photo",
+      "15 % de descuento en tu primera compra": "15% off your first order",
+      "Club Detallarte": "Detallarte Club",
+      "Saltar al contenido": "Skip to content",
+      "Ediciones limitadas": "Limited editions",
+      "sujetas a disponibilidad de telas": "subject to fabric availability",
+      "5 % de descuento al crear tu pack": "5% off when you build a bundle",
+      "Idioma": "Language",
+      "Buscar": "Search",
+      "Mi encargo": "My order",
+      "Detallarte Handmade · Inicio": "Detallarte Handmade · Home",
+      "Principal": "Main",
+      "Principal (compacta)": "Main (compact)",
+      "Secciones": "Sections",
+      "Inicio": "Home",
+      "Migas de pan": "Breadcrumb",
+      "Costura artesanal para bebés y mamás": "Handmade sewing for babies and mums",
+      "Detallarte HANDMADE: neceseres, sacos de capazo, bolsos, toallas, babitas y recuerdos bordados a mano para bebés, mamás y ocasiones especiales. Ediciones limitadas.": "Detallarte HANDMADE: pouches, carrycot footmuffs, stroller bags, towels, bibs and hand-embroidered keepsakes for babies, mums and special occasions. Limited editions.",
+      "Garantías": "Our promise",
+      "Hecho a mano": "Handmade",
+      "Pieza a pieza, en el taller": "Piece by piece, in our studio",
+      "Edición limitada": "Limited edition",
+      "Sujeta a disponibilidad de telas": "Subject to fabric availability",
+      "Sin pago online": "No online payment",
+      "Confirmamos cada encargo por email": "We confirm every order by email",
+      "Atención personal": "Personal service",
+      "Te asesoramos en tu encargo": "We help you with your order",
+      "Costura y confección artesanal para bebés, mamás y ocasiones especiales. Cada pieza se cose a mano en ediciones limitadas, sujetas a disponibilidad de telas.": "Handmade sewing for babies, mums and special occasions. Every piece is sewn by hand in limited editions, subject to fabric availability.",
+      "Colecciones": "Collections",
+      "La casa": "About us",
+      "Contacto": "Contact",
+      "El taller": "The studio",
+      "Cómo encargar": "How to order",
+      "Las telas": "Fabrics",
+      "Escríbenos": "Write to us",
+      "Hecho a mano en España": "Handmade in Spain",
+      "Esta web no procesa pagos: cada encargo se confirma por email.": "This website does not take payments: every order is confirmed by email.",
+      "Personalizar": "Customise",
+      "Ver todo": "View all",
+      "Seguir": "Follow",
+      "Ediciones limitadas.": "Limited editions.",
+      "Cada pieza se cose a mano y está sujeta a la disponibilidad de telas. Si una tela se agota, te propondremos alternativas.": "Every piece is sewn by hand and depends on fabric availability. If a fabric runs out, we will suggest alternatives.",
+      "Disponible": "Available",
+      "Últimos metros": "Last metres",
+      "Agotada": "Sold out",
+      "Bolso para carro y babita Detallarte": "Detallarte stroller bag and bib",
+      "Nombre bordado en bastidor": "Embroidered name in a hoop",
+      "Nueva colección {year}": "New collection {year}",
+      "Cosido a mano, pensado para durar.": "Sewn by hand, made to last.",
+      "Neceseres, sacos y bolsos para bebés, mamás y días especiales. Elige la tela, borda sus iniciales y crea tu pack con un {pct} % de descuento.": "Pouches, footmuffs and bags for babies, mums and special days. Choose the fabric, add hand-embroidered initials and build a bundle for {pct}% off.",
+      "Ver colecciones": "Shop collections",
+      "Lo más pedido": "Best seller",
+      "Novedades": "New in",
+      "Para ti y para regalar": "For you and for gifting",
+      "Una aguja, un hilo y todo el tiempo que haga falta.": "A needle, a thread and all the time it takes.",
+      "Detallarte nace en un pequeño taller de costura con una idea sencilla: que las cosas que os acompañan cada día sean bonitas, prácticas y vuestras.": "Detallarte was born in a small sewing studio with a simple idea: the things that go everywhere with you should be beautiful, practical and truly yours.",
+      "Cortamos, cosemos y bordamos cada pieza a mano, en tiradas cortas de telas escogidas una a una. Cuando una tela se termina, la pieza no vuelve.": "We cut, sew and embroider every piece by hand, in small runs of hand-picked fabrics. When a fabric runs out, the piece does not come back.",
+      "Elige": "Choose",
+      "Recorre las colecciones y escoge tus piezas.": "Browse the collections and pick your pieces.",
+      "Personaliza": "Customise",
+      "Tela, iniciales bordadas y charms, con vista previa al momento.": "Fabric, embroidered initials and charms, with a live preview.",
+      "Crea tu pack": "Build a bundle",
+      "Combina colecciones y te aplicamos un {pct} % de descuento.": "Mix collections and get {pct}% off.",
+      "¡Lo quiero!": "I want it!",
+      "Sin pagos en la web: te escribimos para confirmar telas, plazos y envío.": "No payment online: we email you to confirm fabrics, timing and shipping.",
+      "Telas de temporada": "Fabrics of the season",
+      "Pocos metros de cada tela. Cuando se agota, no vuelve.": "Only a few metres of each fabric. Once it is gone, it is gone.",
+      "Cargando publicaciones…": "Loading posts…",
+      "Hablemos de tu encargo": "Let's talk about your order",
+      "¿Una idea, un evento o dudas sobre una tela? Escríbenos y te responderemos personalmente.": "An idea, an event or a question about a fabric? Write to us and we will reply personally.",
+      "Nombre": "Name",
+      "Mensaje": "Message",
+      "Acepto que Detallarte use estos datos para responder a mi consulta.": "I agree that Detallarte may use this information to reply to my enquiry.",
+      "Enviar mensaje": "Send message",
+      "Todo": "All",
+      "Colección": "Collection",
+      "Filtrar por línea": "Filter by line",
+      "Ordenar": "Sort",
+      "Recomendado": "Recommended",
+      "Precio: menor a mayor": "Price: low to high",
+      "Precio: mayor a menor": "Price: high to low",
+      "Próximamente": "Coming soon",
+      "Estamos preparando esta pieza. Si te interesa, te avisamos en cuanto esté lista.": "We are working on this piece. If you are interested, we'll let you know as soon as it is ready.",
+      "Avisadme": "Notify me",
+      "1 pieza": "1 piece",
+      "{n} piezas": "{n} pieces",
+      "Segunda tela": "Second fabric",
+      "La tela": "Fabric",
+      "Combina dos telas de temporada": "Combine two seasonal fabrics",
+      "{n} telas de temporada": "{n} seasonal fabrics",
+      "Últimos metros · Las telas agotadas no se pueden elegir.": "Last metres · Sold-out fabrics cannot be selected.",
+      "El nombre": "The name",
+      "El bordado": "Embroidery",
+      "Bordado a mano, incluido": "Hand embroidery, included",
+      "Iniciales a mano · +{price} por letra": "Hand-embroidered initials · +{price} per letter",
+      "El bordado del nombre está incluido en el precio.": "Name embroidery is included in the price.",
+      "Bordado a mano · +{price} por inicial (máx. {max}).": "Hand embroidery · +{price} per initial (max. {max}).",
+      "Añadir iniciales bordadas a mano": "Add hand-embroidered initials",
+      "Nombre del bebé": "Baby's name",
+      "Iniciales (hasta {max})": "Initials (up to {max})",
+      "Ej. Lucía": "E.g. Lucía",
+      "Ej. LMG": "E.g. LMG",
+      "Estilo de letra": "Lettering style",
+      "Color del hilo": "Thread colour",
+      "Los detalles": "Finishing touches",
+      "Charms y accesorios para hacerlo suyo": "Charms and extras to make it theirs",
+      "¿Buscas otro detalle? Cuéntanoslo en las notas.": "Looking for something else? Tell us in the notes.",
+      "La ficha": "Details",
+      "Medidas y cuidados": "Size and care",
+      "Confección": "Making",
+      "Artesanal, cosido a mano": "Handcrafted, sewn by hand",
+      "Cuidados": "Care",
+      "Lavado a 30 °C, del revés. No usar secadora.": "Wash at 30 °C, inside out. Do not tumble dry.",
+      "Notas para el taller (opcional)": "Notes for the studio (optional)",
+      "Fecha del evento, preferencias, dudas…": "Event date, preferences, questions…",
+      "Cantidad": "Quantity",
+      "Menos": "Less",
+      "Más": "More",
+      "Guardar cambios": "Save changes",
+      "Añadir al encargo": "Add to order",
+      "Lo quiero ya": "Order now",
+      "Combina 2 o más piezas de cualquier colección y te aplicamos un {pct} % de descuento automático.": "Combine 2 or more pieces from any collection and get {pct}% off automatically.",
+      "Combínalo": "Pair it with",
+      "Completa tu pack": "Complete your bundle",
+      "Reducir": "Shrink",
+      "Ampliar": "Expand",
+      "Vista previa orientativa. Cada pieza es única: la colocación del estampado y del bordado puede variar ligeramente.": "Preview for guidance only. Every piece is unique: the placement of the print and embroidery may vary slightly.",
+      "Vista previa: {name}": "Preview: {name}",
+      "bordado": "embroidery",
+      "base": "base",
+      "Escribe el nombre que quieres bordar.": "Type the name you want embroidered.",
+      "Escribe las iniciales o desactiva el bordado.": "Type the initials or turn off embroidery.",
+      "Cambios guardados en tu encargo.": "Changes saved to your order.",
+      "Añadido. ¡Tu pack ya tiene un {pct} % de descuento!": "Added. Your bundle now gets {pct}% off!",
+      "Añadido a tu encargo. Añade otra pieza y consigue un {pct} % de descuento.": "Added to your order. Add another piece and get {pct}% off.",
+      "Ver encargo": "View order",
+      "Tu encargo está vacío": "Your order is empty",
+      "Elige piezas de cualquier colección, personalízalas y crea tu pack con un {pct} % de descuento automático.": "Choose pieces from any collection, customise them and build a bundle for {pct}% off automatically.",
+      "Editar": "Edit",
+      "Quitar": "Remove",
+      "ud.": "unit",
+      "−{pct} % aplicado en una unidad ({amount})": "−{pct}% applied to one unit ({amount})",
+      "{pct} % en los artículos adicionales": "{pct}% off additional items",
+      "{pct} % en el artículo de menor precio": "{pct}% off the lowest-priced item",
+      "¡Pack conseguido! Se aplica un {note}.": "Bundle unlocked! You get {note}.",
+      "Añade {n} pieza más de cualquier colección y obtén un {pct} % de descuento.": "Add {n} more piece from any collection and get {pct}% off.",
+      "Tu pack": "Your bundle",
+      "Tu encargo": "Your order",
+      "Revisa tus piezas. No se realiza ningún pago: al pulsar «¡Lo quiero!» nos llega tu encargo y te escribimos para confirmarlo.": "Review your pieces. No payment is taken: when you tap “I want it!” we receive your order and email you to confirm it.",
+      "Resumen del encargo": "Order summary",
+      "Resumen": "Summary",
+      "Artículos": "Items",
+      "Envío": "Shipping",
+      "Se confirma por email": "Confirmed by email",
+      "Descuento pack": "Bundle discount",
+      "desde {n} artículos": "from {n} items",
+      "Total estimado": "Estimated total",
+      "Gastos de envío y plazos de confección se confirman por email según disponibilidad de telas.": "Shipping costs and making times are confirmed by email, depending on fabric availability.",
+      "Vaciar encargo": "Empty order",
+      "Has quitado «{name}».": "You removed “{name}”.",
+      "Deshacer": "Undo",
+      "Has vaciado tu encargo.": "You emptied your order.",
+      "Telas": "Fabrics",
+      "Nombre bordado": "Embroidered name",
+      "\"{text}\" · letra {font} · hilo {thread}": "\"{text}\" · {font} lettering · {thread} thread",
+      "Sin bordado": "No embroidery",
+      "Ninguno": "None",
+      "Notas": "Notes",
+      "Déjanos tus datos y te escribiremos para confirmar telas, plazos y envío.": "Leave your details and we will email you to confirm fabrics, timing and shipping.",
+      "No se realiza ningún pago ahora.": "No payment is taken now.",
+      "(incluye −{amount} pack)": "(includes −{amount} bundle)",
+      "Nombre y apellidos": "Full name",
+      "Teléfono": "Phone",
+      "Ciudad / Provincia": "City / Region",
+      "¿Para cuándo lo necesitas?": "When do you need it?",
+      "Prefiero que me contactéis por": "Preferred contact",
+      "Comentarios": "Comments",
+      "Evento, regalo, dudas sobre telas…": "Event, gift, questions about fabrics…",
+      "Acepto que Detallarte use mis datos para gestionar este encargo.": "I agree that Detallarte may use my details to handle this order.",
+      "Enviar mi encargo": "Send my order",
+      "Enviando…": "Sending…",
+      "¡Gracias, {name}!": "Thank you, {name}!",
+      "Se ha abierto tu programa de correo con el encargo ya redactado. Solo tienes que pulsar <strong>Enviar</strong>.": "Your email app has opened with the order already written. Just tap <strong>Send</strong>.",
+      "Hemos recibido tu encargo. Te escribiremos muy pronto a <strong>{email}</strong> para confirmar los detalles.": "We have received your order. We will write to <strong>{email}</strong> very soon to confirm the details.",
+      "Referencia": "Reference",
+      "Ver resumen enviado": "View the summary sent (in Spanish)",
+      "Con cariño, desde el taller.": "With love, from the studio.",
+      "Volver al inicio": "Back to home",
+      "No se ha podido enviar. Inténtalo de nuevo o escríbenos a": "It could not be sent. Please try again or write to us at",
+      "Se ha abierto tu programa de correo con el mensaje.": "Your email app has opened with your message.",
+      "¡Mensaje enviado! Te responderemos pronto.": "Message sent! We will reply soon.",
+      "No se ha podido enviar. Escríbenos directamente por email.": "It could not be sent. Please email us directly.",
+      "Ver publicación": "View post",
+      "Ver pieza": "View piece",
+      "Ver": "View",
+      "Ver esta publicación en Instagram": "View this post on Instagram",
+      "Personalizar este producto": "Customise this product",
+      "Ver perfil en Instagram": "View profile on Instagram",
+      "Ver en Instagram": "View on Instagram",
+      "Publicación anterior": "Previous post",
+      "Anterior": "Previous",
+      "Publicación siguiente": "Next post",
+      "Siguiente": "Next",
+      "Neceser, saco, babita, cruz…": "Pouch, footmuff, bib, cross…",
+      "Buscar productos": "Search products",
+      "No hay resultados. Prueba con otra palabra.": "No results. Try another word.",
+      "Página no encontrada": "Page not found",
+      "Este hilo no lleva a ninguna parte": "This thread leads nowhere",
+      "La página que buscas no existe.": "The page you are looking for does not exist."
+    },
+    "data": {
+      "en": {
+        "collections": {
+          "mum-beauty": {
+            "tagline": "For her: order, beauty and stylish travel.",
+            "intro": "Pouches and bags for mums who carry it all: the stroller, the hair dryer, the make-up and the weekend suitcase."
+          },
+          "woman": {
+            "tagline": "To dress up special days.",
+            "intro": "Bags, toiletry bags and accessories designed to go with you every day, on your travels and in those small special moments. Handmade pieces with unique details that you can personalise to your taste."
+          },
+          "baby": {
+            "tagline": "Three styles for their very first outings.",
+            "intro": "Each line includes a coordinated pouch, carrycot footmuff and stroller bag. Choose the style you love and pair it with your favourite fabric."
+          },
+          "extras": {
+            "tagline": "The little everyday essentials.",
+            "intro": "Towels, bibs, change bags and changing mats to complete your baby layette."
+          },
+          "special": {
+            "tagline": "Seasonal pieces and moments to remember forever.",
+            "intro": "Christenings, communions, weddings and births: unique pieces to keep as a memento."
+          }
+        },
+        "lines": {
+          "essential": {
+            "desc": "The basic you can't do without in the stroller."
+          },
+          "hair-go": {
+            "desc": "Your hair tools, protected and organised."
+          },
+          "beauty": {
+            "desc": "Plenty of room for products, make-up and brushes."
+          },
+          "mums-bag": {
+            "desc": "For getaways, the hospital and first trips."
+          },
+          "baby-calm": {
+            "desc": "Clean, simple lines for lovers of understated style."
+          },
+          "baby-bloom": {
+            "desc": "Delicate ruffles that make it special."
+          },
+          "baby-dream": {
+            "desc": "More space and detail: a hood and outer pockets."
+          },
+          "chalecos": {
+            "name": "Waistcoats",
+            "desc": "A stylish basic. New design coming soon."
+          },
+          "fajines": {
+            "name": "Sashes",
+            "desc": "The touch that transforms any dress."
+          },
+          "toallas": {
+            "name": "Towels",
+            "desc": "Soft, absorbent and in a matching fabric."
+          },
+          "babitas": {
+            "name": "Burp cloths",
+            "desc": "Practical and pretty, in two designs."
+          },
+          "saquitos": {
+            "name": "Change bags",
+            "desc": "Keep a change of clothes always at hand. All can be embroidered."
+          },
+          "cambiadores": {
+            "name": "Changing mats",
+            "desc": "At home or on the go, always clean and at hand."
+          },
+          "hamaca": {
+            "name": "Bouncer cover",
+            "desc": "Coming soon to the studio."
+          },
+          "fundas": {
+            "name": "Book covers",
+            "desc": "Fabric covers for books, missals and notebooks."
+          },
+          "cruces": {
+            "name": "Fabric crosses",
+            "desc": "For cots, strollers, christenings and communions."
+          },
+          "bordados": {
+            "name": "Special embroidery",
+            "desc": "Hand-embroidered details for unique days."
+          }
+        },
+        "fabrics": {
+          "muselina-flores-azules": "Blue floral muslin",
+          "vichy-beige": "Beige gingham",
+          "diente-leon": "Sky blue dandelion",
+          "flores-frambuesa": "Raspberry sprigs",
+          "florecitas-rosa": "Pink ditsy flowers",
+          "escamas-frambuesa": "Raspberry scales",
+          "flores-rosa-claro": "Light pink flowers",
+          "muselina-azul": "Blue muslin",
+          "geometrico-salvia": "Sage geometric",
+          "floral-verde": "Green floral",
+          "azul-marino": "Navy canvas",
+          "muselina-crema": "Cream muslin",
+          "lino-azul": "Grey-blue linen"
+        },
+        "sashFabrics": {
+          "fajin-topos-cara": "Chocolate dot jacquard · face",
+          "fajin-topos-reverso": "Chocolate dot jacquard · reverse",
+          "fajin-trazos-cara": "Smoke blue dash jacquard · face",
+          "fajin-trazos-reverso": "Smoke blue dash jacquard · reverse",
+          "fajin-damasco": "Olive green damask",
+          "fajin-rombos": "Multicolour diamonds",
+          "fajin-chenilla-azul": "Denim blue chenille",
+          "fajin-burdeos": "Burgundy twill",
+          "fajin-azul": "French blue satin"
+        },
+        "towels": {
+          "blanco": "White",
+          "crudo": "Ecru",
+          "beige": "Beige",
+          "rosa": "Dusty pink",
+          "salvia": "Sage green",
+          "celeste": "Baby blue",
+          "gris": "Pearl grey",
+          "marino": "Navy"
+        },
+        "bias": {
+          "blanco": "White",
+          "crudo": "Ecru",
+          "mostaza": "Mustard",
+          "rosa": "Pink",
+          "salvia": "Sage",
+          "celeste": "Sky blue",
+          "marino": "Navy",
+          "terracota": "Terracotta"
+        },
+        "zippers": {
+          "blanco": "White",
+          "crudo": "Ecru",
+          "beige": "Beige",
+          "rosa": "Pink",
+          "salvia": "Sage",
+          "azul": "Blue",
+          "negro": "Black"
+        },
+        "pullers": {
+          "dorado": "Gold",
+          "plata": "Silver"
+        },
+        "handles": {
+          "beige": "Beige",
+          "crudo": "Ecru",
+          "rosa": "Pink",
+          "salvia": "Sage",
+          "verde": "Bottle green",
+          "azul": "Blue",
+          "marino": "Navy",
+          "negro": "Black"
+        },
+        "threads": {
+          "blanco": "White",
+          "crudo": "Ecru",
+          "rosa": "Pink",
+          "salvia": "Sage",
+          "azul": "Blue",
+          "dorado": "Gold",
+          "chocolate": "Chocolate"
+        },
+        "fonts": {
+          "script": "By hand",
+          "serif": "Classic",
+          "round": "Rounded"
+        },
+        "ribbons": {
+          "raso": {
+            "blanco": "White",
+            "marfil": "Ivory",
+            "rosa": "Dusty pink",
+            "beige": "Beige",
+            "salvia": "Sage green",
+            "celeste": "Baby blue"
+          },
+          "espiga": {
+            "crudo": "Ecru",
+            "beige": "Beige",
+            "rosa": "Pink",
+            "salvia": "Sage",
+            "azul": "Blue",
+            "mostaza": "Mustard"
+          },
+          "terciopelo": {
+            "verde": "Bottle green",
+            "camel": "Camel",
+            "rosa": "Blush pink",
+            "marino": "Navy",
+            "burdeos": "Burgundy",
+            "gris": "Pearl grey"
+          }
+        },
+        "charms": {
+          "corazon": "Gold heart charm",
+          "estrella": "Star charm",
+          "luna": "Moon charm",
+          "perla": "Pearl beads",
+          "lazo": "Satin bow",
+          "pompon": "Cotton pompom",
+          "inicial": "Metal initial",
+          "etiqueta": "\"Made with love\" tag"
+        },
+        "products": {
+          "woman-chaleco": {
+            "name": "Detallarte waistcoat",
+            "short": "Padded, with ties to close.",
+            "description": "Padded waistcoat sewn by hand, bound and closed with ties. Write to us and we'll tell you about sizes and lead times.",
+            "dims": [
+              [
+                "Sizes",
+                "XS to XL (made to measure on request)"
+              ],
+              [
+                "Fastening",
+                "Ties"
+              ],
+              [
+                "Finish",
+                "Contrast binding"
+              ]
+            ]
+          },
+          "woman-fajin": {
+            "name": "Sash",
+            "short": "For weddings, communions and celebrations.",
+            "description": "Fitted fabric sash that ties at the back with ribbons, to define the waist and add a special touch to any dress. There are two models with different designs: Flower (soft shape with a point) and Peak (with a V neckline). It is reversible: you can choose a different fabric for each side.",
+            "dims": [
+              [
+                "Width",
+                "Up to 14 cm at the centre"
+              ],
+              [
+                "Fastening",
+                "Ribbons to tie"
+              ],
+              [
+                "Inside",
+                "Interfacing"
+              ]
+            ]
+          },
+          "essential-neceser-carro": {
+            "name": "Mum's pouch",
+            "short": "Your everyday essentials, in any bag.",
+            "description": "Padded pouch designed to go inside any handbag or stroller bag, so you don't need to carry another bag. It fits just your everyday essentials: wallet, keys, phone, cream, dummy and a couple of nappies.",
+            "dims": [
+              [
+                "Size",
+                "22 × 15 × 8 cm"
+              ],
+              [
+                "Use",
+                "Inside any handbag or stroller bag"
+              ],
+              [
+                "Closure",
+                "Zip"
+              ],
+              [
+                "Inside",
+                "Padded"
+              ]
+            ]
+          },
+          "hairgo-dyson": {
+            "name": "Hair dryer case",
+            "short": "Dyson-style: long and padded.",
+            "description": "Long, padded case designed for Dyson-style hair dryers. It protects it from knocks in your suitcase and keeps it together with its attachments. With a side handle for easy carrying.",
+            "dims": [
+              [
+                "Size",
+                "32 × 14 × 12 cm"
+              ],
+              [
+                "For",
+                "Dyson-style hair dryers"
+              ],
+              [
+                "Inside",
+                "Protective padding"
+              ],
+              [
+                "Closure",
+                "Zip"
+              ],
+              [
+                "Extra",
+                "Side handle"
+              ]
+            ]
+          },
+          "hairgo-planchas": {
+            "name": "Hair straightener case",
+            "short": "Envelope style, padded, with ruffles.",
+            "description": "Envelope-style padded case finished with ruffles. It protects your straightener in your suitcase or drawer and closes with a flap.",
+            "dims": [
+              [
+                "Size",
+                "36 × 14 cm"
+              ],
+              [
+                "Shape",
+                "Envelope"
+              ],
+              [
+                "Inside",
+                "Padded"
+              ],
+              [
+                "Detail",
+                "Ruffles"
+              ],
+              [
+                "Closure",
+                "Flap"
+              ]
+            ]
+          },
+          "beauty-cuadrado": {
+            "name": "Make-up bag",
+            "short": "Roomy and padded, for all your make-up.",
+            "description": "Roomy, padded bag for all kinds of make-up, brushes and products. Its box shape stands up on its own and opens wide; with a wrist strap to carry it.",
+            "dims": [
+              [
+                "Size",
+                "25 × 17 × 15 cm"
+              ],
+              [
+                "Inside",
+                "Roomy and padded"
+              ],
+              [
+                "Closure",
+                "Zip"
+              ],
+              [
+                "Extra",
+                "Wrist strap"
+              ]
+            ]
+          },
+          "mumsbag-weekend": {
+            "name": "Weekend bag",
+            "short": "With an outer pocket and long handles.",
+            "description": "Roomy bag with an outer pocket and long handles to carry on your shoulder. Perfect for weekend getaways.",
+            "dims": [
+              [
+                "Size",
+                "50 × 30 × 25 cm"
+              ],
+              [
+                "Handles",
+                "Long (shoulder)"
+              ],
+              [
+                "Pockets",
+                "1 outer"
+              ],
+              [
+                "Base",
+                "Reinforced"
+              ]
+            ]
+          },
+          "mumsbag-hospital": {
+            "name": "Hospital or baby's travel bag",
+            "short": "Rectangular, with two outer pockets.",
+            "description": "Rectangular bag with two outer pockets running side to side, to keep everything at hand on the big day: baby clothes, nappies and documents.",
+            "dims": [
+              [
+                "Size",
+                "45 × 30 × 20 cm"
+              ],
+              [
+                "Shape",
+                "Rectangular"
+              ],
+              [
+                "Pockets",
+                "2 outer, side to side"
+              ],
+              [
+                "Closure",
+                "Top zip"
+              ]
+            ]
+          },
+          "calm-neceser": {
+            "name": "Basic baby pouch",
+            "short": "Basic, for baby's essentials.",
+            "description": "Basic zip pouch with a waterproof lining for baby's essentials.",
+            "dims": [
+              [
+                "Size",
+                "22 × 15 × 8 cm"
+              ],
+              [
+                "Closure",
+                "Zip"
+              ],
+              [
+                "Lining",
+                "Waterproof"
+              ]
+            ]
+          },
+          "calm-saco": {
+            "name": "Basic carrycot footmuff",
+            "short": "Basic, with ties to close.",
+            "description": "Padded carrycot footmuff with a basic design that closes with ties. Warm and fits most carrycots.",
+            "dims": [
+              [
+                "Size",
+                "80 × 40 cm"
+              ],
+              [
+                "Closure",
+                "Ties"
+              ],
+              [
+                "Padding",
+                "150 g wadding"
+              ],
+              [
+                "Harness",
+                "5-point slots"
+              ]
+            ]
+          },
+          "calm-bolso": {
+            "name": "Basic stroller bag",
+            "short": "Basic, with inner pockets.",
+            "description": "Stroller bag with a basic design and inner pockets for bottle, dummy and wipes.",
+            "dims": [
+              [
+                "Size",
+                "40 × 30 × 12 cm"
+              ],
+              [
+                "Pockets",
+                "Inner"
+              ],
+              [
+                "Straps",
+                "Adjustable straps"
+              ],
+              [
+                "Closure",
+                "Zip"
+              ]
+            ]
+          },
+          "bloom-neceser": {
+            "name": "Flat ruffled pouch",
+            "short": "Flat, with a delicate ruffle.",
+            "description": "Flat pouch finished with ruffles and a waterproof lining.",
+            "dims": [
+              [
+                "Size",
+                "24 × 16 cm"
+              ],
+              [
+                "Shape",
+                "Flat"
+              ],
+              [
+                "Detail",
+                "Ruffles"
+              ],
+              [
+                "Lining",
+                "Waterproof"
+              ]
+            ]
+          },
+          "bloom-saco": {
+            "name": "Ruffled carrycot footmuff",
+            "short": "Like the Calm, with ruffles.",
+            "description": "Carrycot footmuff like the Baby Calm, closing with ties, but finished with ruffles.",
+            "dims": [
+              [
+                "Size",
+                "80 × 40 cm"
+              ],
+              [
+                "Closure",
+                "Ties"
+              ],
+              [
+                "Detail",
+                "Ruffles"
+              ],
+              [
+                "Padding",
+                "150 g wadding"
+              ]
+            ]
+          },
+          "bloom-bolso": {
+            "name": "Stroller bag with ruffles and bows",
+            "short": "Elegant, with inner pockets only.",
+            "description": "Elegant stroller bag with ruffles, bows to tie it on and inner pockets only.",
+            "dims": [
+              [
+                "Size",
+                "40 × 30 × 12 cm"
+              ],
+              [
+                "Detail",
+                "Ruffles"
+              ],
+              [
+                "Attachment",
+                "Bows"
+              ],
+              [
+                "Pockets",
+                "Inner only"
+              ]
+            ]
+          },
+          "dream-neceser": {
+            "name": "Large nappy and wipes pouch",
+            "short": "Large, for nappies, wipes and more.",
+            "description": "Large pouch for nappies, wipes, creams and a change of clothes.",
+            "dims": [
+              [
+                "Size",
+                "30 × 20 × 15 cm"
+              ],
+              [
+                "For",
+                "Nappies, wipes and creams"
+              ],
+              [
+                "Closure",
+                "Zip"
+              ]
+            ]
+          },
+          "dream-saco": {
+            "name": "Hooded carrycot footmuff",
+            "short": "Hood that attaches and detaches with buttons.",
+            "description": "Padded carrycot footmuff with a hood that attaches and detaches with buttons.",
+            "dims": [
+              [
+                "Size",
+                "85 × 40 cm"
+              ],
+              [
+                "Hood",
+                "Attaches with buttons"
+              ],
+              [
+                "Padding",
+                "200 g wadding"
+              ],
+              [
+                "Harness",
+                "5-point slots"
+              ]
+            ]
+          },
+          "dream-bolso": {
+            "name": "Stroller bag with outer pockets",
+            "short": "Elasticated side pockets and inner pockets.",
+            "description": "Stroller bag with elasticated outer side pockets and inner pockets to keep everything at hand.",
+            "dims": [
+              [
+                "Size",
+                "42 × 32 × 14 cm"
+              ],
+              [
+                "Pockets",
+                "Elasticated outer side + inner"
+              ],
+              [
+                "Straps",
+                "Handlebar loops"
+              ],
+              [
+                "Closure",
+                "Zip"
+              ]
+            ]
+          },
+          "toalla-cloud": {
+            "name": "Baby Cloud towel",
+            "short": "With hood and bias binding.",
+            "description": "Hooded baby towel finished with bias binding. Soft and very absorbent.",
+            "dims": [
+              [
+                "Size",
+                "80 × 80 cm"
+              ],
+              [
+                "Fabric",
+                "100% cotton terry"
+              ],
+              [
+                "Detail",
+                "Hood and bias binding"
+              ]
+            ]
+          },
+          "toalla-essential": {
+            "name": "Baby Essential towel",
+            "short": "Basic, without hood.",
+            "description": "Basic baby towel, without hood.",
+            "dims": [
+              [
+                "Size",
+                "70 × 70 cm"
+              ],
+              [
+                "Fabric",
+                "100% cotton terry"
+              ],
+              [
+                "Detail",
+                "No hood"
+              ]
+            ]
+          },
+          "babita-essential": {
+            "name": "Baby Essential burp cloth",
+            "short": "Shoulder cloth, rectangular design.",
+            "description": "Rectangular shoulder burp cloth with an absorbent terry back.",
+            "dims": [
+              [
+                "Size",
+                "40 × 22 cm"
+              ],
+              [
+                "Back",
+                "Absorbent terry"
+              ]
+            ]
+          },
+          "babita-bloom": {
+            "name": "Baby Bloom burp cloth",
+            "short": "Shoulder cloth, peanut shaped.",
+            "description": "Peanut-shaped shoulder burp cloth with an absorbent terry back.",
+            "dims": [
+              [
+                "Size",
+                "40 × 22 cm"
+              ],
+              [
+                "Back",
+                "Absorbent terry"
+              ]
+            ]
+          },
+          "saquito-essential": {
+            "name": "Baby Essential bag",
+            "short": "Basic, with a drawstring.",
+            "description": "Bag in two combined fabrics, with a ribbon to close it.",
+            "dims": [
+              [
+                "Size",
+                "25 × 30 cm"
+              ],
+              [
+                "Closure",
+                "Drawstring"
+              ],
+              [
+                "Fabrics",
+                "Two combined"
+              ]
+            ]
+          },
+          "saquito-dream": {
+            "name": "Baby Dream bag",
+            "short": "With a flap, combining two fabrics.",
+            "description": "Bag with a flap combining two fabrics of your choice.",
+            "dims": [
+              [
+                "Size",
+                "25 × 30 cm"
+              ],
+              [
+                "Detail",
+                "Flap with snaps"
+              ],
+              [
+                "Fabrics",
+                "Two combined"
+              ]
+            ]
+          },
+          "saquito-bloom": {
+            "name": "Baby Bloom bag",
+            "short": "With a ruffled flap.",
+            "description": "Bag for spare clothes with a ruffled flap and snap fastening. You choose the bag fabric and the flap and ruffle fabric.",
+            "dims": [
+              [
+                "Size",
+                "25 × 30 cm"
+              ],
+              [
+                "Detail",
+                "Ruffled flap"
+              ],
+              [
+                "Closure",
+                "Flap"
+              ]
+            ]
+          },
+          "cambiador-essential": {
+            "name": "Baby Essential changing mat",
+            "short": "Basic rectangular design.",
+            "description": "Padded changing mat with a basic rectangular design.",
+            "dims": [
+              [
+                "Size",
+                "70 × 50 cm"
+              ],
+              [
+                "Shape",
+                "Rectangular"
+              ],
+              [
+                "Inside",
+                "Waterproof terry"
+              ],
+              [
+                "Closure",
+                "Ribbon of your choice"
+              ]
+            ]
+          },
+          "cambiador-dream": {
+            "name": "Baby Dream changing mat",
+            "short": "Different shape and interchangeable towel.",
+            "description": "Changing mat with a different shape and an interchangeable terry towel that comes off with buttons so you can wash it separately.",
+            "dims": [
+              [
+                "Size",
+                "70 × 50 cm"
+              ],
+              [
+                "Detail",
+                "Interchangeable towel"
+              ],
+              [
+                "Inside",
+                "Waterproof terry"
+              ],
+              [
+                "Closure",
+                "Ribbon of your choice"
+              ]
+            ]
+          },
+          "cambiador-bloom": {
+            "name": "Baby Bloom changing mat",
+            "short": "Ruffled flap and a different shape.",
+            "description": "Changing mat with a ruffled flap and a different shape.",
+            "dims": [
+              [
+                "Open size",
+                "60 × 40 cm"
+              ],
+              [
+                "Detail",
+                "Ruffled flap"
+              ],
+              [
+                "Inside",
+                "Waterproof terry"
+              ],
+              [
+                "Closure",
+                "Ribbon of your choice"
+              ]
+            ]
+          },
+          "funda-essential": {
+            "name": "Essential cover",
+            "short": "Classic, with flaps.",
+            "description": "Fabric cover for a book or missal with inner flaps.",
+            "dims": [
+              [
+                "Size",
+                "Made to measure (up to 22 × 15 cm)"
+              ],
+              [
+                "Detail",
+                "Inner flap"
+              ],
+              [
+                "Inside",
+                "Interfacing"
+              ]
+            ]
+          },
+          "funda-soul": {
+            "name": "Soul cover",
+            "short": "Outer pocket and clip or bow closure.",
+            "description": "Cover with an outer pocket for prayer cards or keepsakes and a clip or bow closure.",
+            "dims": [
+              [
+                "Size",
+                "Made to measure (up to 22 × 15 cm)"
+              ],
+              [
+                "Detail",
+                "Outer pocket"
+              ],
+              [
+                "Closure",
+                "Clip or bow"
+              ]
+            ]
+          },
+          "funda-grace": {
+            "name": "Grace cover",
+            "short": "With compartments.",
+            "description": "Cover with inner compartments for a pen, rosary and cards.",
+            "dims": [
+              [
+                "Size",
+                "Made to measure (up to 22 × 15 cm)"
+              ],
+              [
+                "Inside",
+                "Pen holder + 2 compartments"
+              ],
+              [
+                "Closure",
+                "Elastic band"
+              ]
+            ]
+          },
+          "cruz-grande": {
+            "name": "Large cross for cot or stroller",
+            "short": "For the cot, with optional embroidery.",
+            "description": "Padded fabric cross to hang on the cot or stroller. You choose the fabric, the hanging ribbon (velvet or satin) and, if you like, we hand-embroider the initials or the name.",
+            "dims": [
+              [
+                "Size",
+                "30 × 22 cm"
+              ],
+              [
+                "Filling",
+                "Hypoallergenic fibre"
+              ],
+              [
+                "Hanger",
+                "Velvet or satin ribbon"
+              ]
+            ]
+          },
+          "cruz-bautizo": {
+            "name": "Christening or communion crosses",
+            "short": "Guest favours, in packs of 6.",
+            "description": "Small fabric crosses, perfect as guest favours. Sold in packs of 6: choose how many packs you need, the fabric, the ribbon colour and, if you want them embroidered, the embroidery colour.",
+            "dims": [
+              [
+                "Size",
+                "10 × 7 cm"
+              ],
+              [
+                "Filling",
+                "Fibre"
+              ],
+              [
+                "Sold",
+                "Packs of 6 crosses"
+              ]
+            ]
+          },
+          "porta-anillos": {
+            "name": "Wedding ring holder",
+            "short": "Hand-embroidered in a hoop.",
+            "description": "Ring holder in a wooden hoop, hand-embroidered with your names, the wedding date and, if you like, a special phrase, in the colours you choose. The rings are tied on with a bow.",
+            "dims": [
+              [
+                "Size",
+                "20 cm hoop (wood)"
+              ],
+              [
+                "Embroidery",
+                "Names, date and phrase, by hand"
+              ],
+              [
+                "Rings",
+                "Tied with a bow"
+              ]
+            ]
+          },
+          "saquito-arras": {
+            "name": "Wedding coin pouch",
+            "short": "Hand-embroidered.",
+            "description": "Pouch to keep the wedding coins. We hand-embroider the initials and a little detail; you choose up to 3 embroidery colours and the ribbon colour.",
+            "dims": [
+              [
+                "Size",
+                "Approx. 10 × 15 cm"
+              ],
+              [
+                "Closure",
+                "Satin ribbon"
+              ],
+              [
+                "Embroidery",
+                "Initials and a detail, by hand"
+              ]
+            ]
+          },
+          "nombre-bebe": {
+            "name": "Embroidered baby name",
+            "short": "Name and date hand-embroidered in a hoop.",
+            "description": "The baby's name and any date you like, hand-embroidered on a special embroidery fabric and presented in a wooden hoop ready to hang. You choose the text and up to 3 colours. If you'd like something special, such as a drawing, tell us in the order notes.",
+            "dims": [
+              [
+                "Size",
+                "20 cm hoop (wood)"
+              ],
+              [
+                "Embroidery",
+                "By hand, up to 3 colours"
+              ],
+              [
+                "Fabric",
+                "Special embroidery fabric"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "detallarte-back",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Servidor y panel de administración de Detallarte HANDMADE",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "import-front": "node scripts/import-front.js",
+    "hash-password": "node scripts/hash-password.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "multer": "^2.0.2"
+  }
+}
