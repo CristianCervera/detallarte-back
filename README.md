@@ -41,9 +41,11 @@ La primera vez el contenido se carga desde `data/seed.json`, que es una copia de
 
 ## Conectar la web con el panel
 
-Hay dos maneras (se explican también en **Publicar y copias**):
+**Si la web y el panel están en el mismo dominio** (ver «Mismo dominio que la web»), ya está todo conectado: no hay que hacer nada.
 
-1. **En directo (recomendado):** en `public/index.html` de la web, cambia las tres líneas de datos por las de este servidor. Lo que se guarda en el panel se ve en la web al momento (caché de 1 minuto):
+Si el back está en otro dominio hay dos maneras (se explican también en **Publicar y copias**):
+
+1. **En directo:** en `public/index.html` de la web, cambia las tres líneas de datos por las de este servidor. Lo que se guarda en el panel se ve en la web al momento (caché de 1 minuto):
 
    ```html
    <script src="https://TU-SERVIDOR/js/config.js"></script>
@@ -57,7 +59,7 @@ Hay dos maneras (se explican también en **Publicar y copias**):
 
 ### Encargos y mensajes
 
-Para que aparezcan en el panel, la web debe enviarlos (además del email) a:
+La web ya los envía (además del email) a:
 
 ```http
 POST /api/encargos
@@ -69,7 +71,7 @@ POST /api/mensajes
 { "tipo": "contacto" | "idea", "nombre": "…", "email": "…", "telefono": "…", "mensaje": "…", …otros campos }
 ```
 
-Solo se aceptan peticiones desde `FRONT_URL` (o `ALLOWED_ORIGINS`), con un máximo de 30 por hora y dirección IP.
+Solo se aceptan peticiones desde el propio dominio o desde `FRONT_URL` (o `ALLOWED_ORIGINS`), con un máximo de 30 por hora y dirección IP.
 
 ## API
 
@@ -98,7 +100,17 @@ Solo se aceptan peticiones desde `FRONT_URL` (o `ALLOWED_ORIGINS`), con un máxi
 - Máximo 10 intentos de acceso cada 15 minutos por IP.
 - Protección CSRF (cabecera obligatoria) y cabeceras de seguridad (`Content-Security-Policy`, `X-Frame-Options`, `nosniff`) en el panel.
 
-## Despliegue gratuito en Cloudflare (recomendado)
+## Mismo dominio que la web: `tudominio.com/admin` (recomendado)
+
+La web (Worker `detallarte`) reenvía al back, por una conexión interna entre Workers (*service binding* `BACK`, gratuita), estas direcciones: `/admin`, `/admin/*`, `/uploads/*`, `/api/encargos`, `/api/mensajes`, `/api/content` y los datos `/js/config.js`, `/js/data.js` y `/js/i18n.js`. Así:
+
+- el panel está en `https://tudominio.com/admin`;
+- la web muestra al momento lo que se guarda en el panel (si el panel no respondiera, usa sus propios archivos de `public/js`);
+- los encargos y mensajes de la web llegan al panel, además del email de siempre.
+
+En este caso no hace falta poner `FRONT_URL` ni `PUBLIC_URL`: se usa el propio dominio. Pasos en el apartado siguiente.
+
+## Despliegue gratuito en Cloudflare
 
 Cuesta 0 €: usa el plan gratuito de Workers y la misma base de datos (Durable Object con SQLite) que ya usa la web para el Club. No hay que crear bases de datos ni discos: Cloudflare la crea sola al publicar.
 
@@ -110,13 +122,16 @@ Cuesta 0 €: usa el plan gratuito de Workers y la misma base de datos (Durable 
 3. Pulsa **Deploy**. El panel quedará en `https://detallarte-back.<tu-cuenta>.workers.dev/admin`.
 4. En el Worker › **Settings** › **Variables and Secrets** añade:
    - `ADMIN_PASSWORD` como **Secret** (tipo *Secret*, no texto): tu contraseña, o mejor su versión cifrada (`npm run hash-password -- "tu contraseña"`).
-   - `FRONT_URL` como texto: la dirección de la web (p. ej. `https://detallarte.<tu-cuenta>.workers.dev` o tu dominio).
    - (Opcional) `ADMIN_USER` si no quieres que el usuario sea `admin`.
+   - (Solo si el back va en un dominio distinto al de la web) `FRONT_URL` con la dirección de la web.
 
    Estas variables no se borran al volver a publicar (`keep_vars` en `wrangler.jsonc`).
-5. Entra en `/admin` con `admin` y tu contraseña. Desde **Usuarios** puedes añadir más personas.
+5. Publica después la web (`detallarte`), que se conecta a este Worker por su nombre (`detallarte-back`).
+6. Tu dominio se añade **a la web**, no al back: Worker `detallarte` › **Settings** › **Domains & Routes** › **Add** › **Custom domain** › `tudominio.com` (y si quieres, otra vez con `www.tudominio.com`). El dominio debe estar gestionado por Cloudflare (sus *nameservers*).
+7. Entra en `https://tudominio.com/admin` con `admin` y tu contraseña. Desde **Usuarios** puedes añadir más personas.
+8. (Recomendado) En el Worker `detallarte-back` › **Settings** › **Domains & Routes**, desactiva `workers.dev` para que el panel solo se abra desde tu dominio.
 
-Cada `push` a esa rama se publica solo. Para un dominio propio (p. ej. `admin.tudominio.com`): Worker › **Settings** › **Domains & Routes** › **Add** › **Custom domain**.
+Cada `push` a esa rama se publica solo.
 
 **Límites del plan gratuito** (de sobra para la tienda): unas 100 000 peticiones al día y varios GB de base de datos. Las imágenes se guardan en la propia base de datos; el panel reduce las fotos grandes a 2000 px antes de subirlas para que ocupen poco.
 

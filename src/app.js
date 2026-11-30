@@ -102,7 +102,9 @@ export function createHandler({ store, config = {} }) {
       const origin = request.headers.get('origin');
       const cors = {};
       if (origin) {
-        if (ALLOWED.length && !ALLOWED.includes(trimSlash(origin))) return json({ error: 'origin' }, 403);
+        // por defecto solo se aceptan envíos de la propia web (mismo dominio) o de FRONT_URL
+        const allowed = ALLOWED.length ? ALLOWED : [url.origin];
+        if (!allowed.includes(trimSlash(origin)) && trimSlash(origin) !== url.origin) return json({ error: 'origin' }, 403);
         Object.assign(cors, { 'access-control-allow-origin': origin, vary: 'Origin', 'access-control-allow-methods': 'POST, OPTIONS', 'access-control-allow-headers': 'content-type', 'access-control-max-age': '86400' });
       }
       if (m === 'OPTIONS') return new Response(null, { status: 204, headers: cors });
@@ -175,7 +177,7 @@ export function createHandler({ store, config = {} }) {
     if (!((user === ADMIN_USER && ADMIN_PASSWORD) || store.getUser(user))) return json({ error: 'Usuario eliminado' }, 401);
 
     /* ---- sesión y resumen ---- */
-    if (r === '/me' && m === 'GET') return json({ user, frontUrl: FRONT_URL, publicUrl: base, orderStatuses: ORDER_STATUSES });
+    if (r === '/me' && m === 'GET') return json({ user, frontUrl: FRONT_URL || url.origin, publicUrl: base, orderStatuses: ORDER_STATUSES });
     if (r === '/stats' && m === 'GET') {
       const { content, updatedAt } = store.getContent();
       const d = content.data || {};
