@@ -1,6 +1,8 @@
 # detallarte-back
 
-Servidor en **Node.js** con el **panel de administración** de la web de Detallarte HANDMADE (`/admin`).
+Servidor en JavaScript con el **panel de administración** de la web de Detallarte HANDMADE (`/admin`).
+
+Se puede publicar **gratis en Cloudflare Workers** (igual que la web) o en cualquier servidor con **Node.js**: el código de la API es el mismo (`src/app.js`) y los datos se guardan en SQLite en los dos casos.
 
 Desde el panel se gestiona todo lo que muestra la web (catálogo, telas, colores, colecciones, configuración, textos en inglés e imágenes) y además los **encargos** y **mensajes** que llegan desde la web.
 
@@ -23,35 +25,19 @@ Desde el panel se gestiona todo lo que muestra la web (catálogo, telas, colores
 
 Antes de guardar, el servidor comprueba que el contenido no rompa la web (identificadores repetidos, productos en colecciones que no existen, precios no numéricos…). Si dos personas editan a la vez, la segunda recibe un aviso en lugar de pisar los cambios de la primera.
 
-## Puesta en marcha
+## Probar en local
 
-Requiere Node.js 20 o superior.
+Requiere Node.js 22.13 o superior.
 
 ```bash
 npm install
-cp .env.example .env      # y rellena ADMIN_PASSWORD, SESSION_SECRET y FRONT_URL
-npm start                 # http://localhost:3000/admin
+cp .env.example .env      # pon ADMIN_PASSWORD y FRONT_URL
+npm start                 # http://localhost:3000/admin  (versión Node.js)
 ```
 
-La primera vez el contenido se carga desde `data/seed.json`, que es una copia del catálogo actual de la web. Para volver a importarlo desde los archivos de la web:
+O con el mismo entorno que Cloudflare: crea un archivo `.dev.vars` con `ADMIN_PASSWORD=…` y ejecuta `npm run dev:cloudflare` (http://localhost:8787/admin).
 
-```bash
-npm run import-front -- ../detallarte/public/js          # sustituye el contenido actual
-npm run import-front -- ../detallarte/public/js --seed   # solo actualiza data/seed.json
-```
-
-### Variables de entorno (`.env`)
-
-| Variable | Para qué sirve |
-| --- | --- |
-| `PORT` | Puerto (3000 por defecto). |
-| `ADMIN_USER` / `ADMIN_PASSWORD` | Usuario principal del panel. La contraseña puede guardarse cifrada: `npm run hash-password -- "mi contraseña"` y pegar el resultado. |
-| `SESSION_SECRET` | Cadena larga y aleatoria para firmar la sesión (si falta, las sesiones se cierran al reiniciar). |
-| `FRONT_URL` | Dirección de la web (p. ej. `https://detallarte.pages.dev`). Se usa para ver sus imágenes en el panel y es el único origen que puede enviar encargos y mensajes. |
-| `ALLOWED_ORIGINS` | (Opcional) Varios orígenes permitidos, separados por comas. Por defecto, `FRONT_URL`. |
-| `PUBLIC_URL` | (Opcional) Dirección pública de este servidor, para las URL de las imágenes subidas. |
-| `DATA_DIR` / `UPLOADS_DIR` | Carpetas de datos e imágenes. **Deben ser persistentes** en el servidor. |
-| `NODE_ENV=production` | Activa la cookie `Secure` (requiere HTTPS). |
+La primera vez el contenido se carga desde `data/seed.json`, que es una copia del catálogo actual de la web. Para actualizar esa copia con lo que haya en la web: `npm run import-front -- ../detallarte/public/js`.
 
 ## Conectar la web con el panel
 
@@ -101,54 +87,52 @@ Solo se aceptan peticiones desde `FRONT_URL` (o `ALLOWED_ORIGINS`), con un máxi
 
 ## Datos y copias
 
-- Todo se guarda en `data/store.json` (escritura atómica). Antes de cada cambio del contenido se guarda una copia en `data/backups/` (las 50 últimas).
-- Las imágenes subidas van a `uploads/<carpeta>/` con un nombre único. Solo se aceptan JPG, PNG, WebP y GIF (se comprueba el contenido, no la extensión), hasta 10 MB.
-- `data/store.json`, `data/backups/` y `uploads/` no se suben a Git: haz copia de esas carpetas o usa **Exportar** en el panel.
+- Todo (contenido, encargos, mensajes, usuarios, copias, historial e imágenes) se guarda en SQLite: en Cloudflare, en el Durable Object; en Node.js, en `DATA_DIR/detallarte.sqlite`.
+- Antes de cada cambio del contenido se guarda una copia (las 50 últimas), que se puede descargar o restaurar desde el panel.
+- Imágenes: JPG, PNG, WebP y GIF (se comprueba el contenido, no la extensión), hasta 10 MB y con nombre único. El panel reduce antes las fotos grandes a 2000 px.
+- La base de datos no se sube a Git: usa de vez en cuando **Exportar** en el panel como copia externa.
 
 ## Seguridad
 
-- Contraseñas con scrypt; sesión en cookie firmada `HttpOnly`, `SameSite=Strict` (y `Secure` en producción), 12 horas.
+- Contraseñas con PBKDF2-SHA256; sesión en cookie firmada `HttpOnly`, `SameSite=Strict` (y `Secure` en producción), 12 horas.
 - Máximo 10 intentos de acceso cada 15 minutos por IP.
 - Protección CSRF (cabecera obligatoria) y cabeceras de seguridad (`Content-Security-Policy`, `X-Frame-Options`, `nosniff`) en el panel.
 
-## Despliegue
+## Despliegue gratuito en Cloudflare (recomendado)
 
-Necesita un servidor Node con **disco persistente** (los datos y las fotos viven en archivos). Cloudflare Pages/Workers no sirve para este servidor.
+Cuesta 0 €: usa el plan gratuito de Workers y la misma base de datos (Durable Object con SQLite) que ya usa la web para el Club. No hay que crear bases de datos ni discos: Cloudflare la crea sola al publicar.
 
-### Railway (recomendado)
+1. En el panel de Cloudflare: **Workers & Pages** › **Create** › **Import a repository** y elige `detallarte-back` (la rama que quieras publicar).
+2. Configuración:
+   - **Project name:** `detallarte-back` (si usas otro, cámbialo también en `wrangler.jsonc`)
+   - **Build command:** *(vacío)*
+   - **Deploy command:** `npx wrangler deploy`
+3. Pulsa **Deploy**. El panel quedará en `https://detallarte-back.<tu-cuenta>.workers.dev/admin`.
+4. En el Worker › **Settings** › **Variables and Secrets** añade:
+   - `ADMIN_PASSWORD` como **Secret** (tipo *Secret*, no texto): tu contraseña, o mejor su versión cifrada (`npm run hash-password -- "tu contraseña"`).
+   - `FRONT_URL` como texto: la dirección de la web (p. ej. `https://detallarte.<tu-cuenta>.workers.dev` o tu dominio).
+   - (Opcional) `ADMIN_USER` si no quieres que el usuario sea `admin`.
 
-1. En [railway.com](https://railway.com) › **New Project** › **Deploy from GitHub repo** › `detallarte-back`. Usará el `Dockerfile`. En **Settings › Source** elige la rama que quieras publicar (p. ej. `main`).
-2. En el servicio: clic derecho › **Attach volume** con *Mount path* `/data`.
-3. En **Variables**:
-   ```
-   NODE_ENV=production
-   DATA_DIR=/data/data
-   UPLOADS_DIR=/data/uploads
-   ADMIN_USER=admin
-   ADMIN_PASSWORD=<resultado de: npm run hash-password -- "tu contraseña">
-   SESSION_SECRET=<cadena larga aleatoria: node -e "console.log(require('crypto').randomBytes(32).toString('hex'))">
-   FRONT_URL=https://<dirección de la web>
-   ```
-   (Railway pone `PORT` solo.)
-4. En **Settings › Networking** › **Generate Domain** (o **Custom Domain**, p. ej. `admin.tudominio.com`, creando en el DNS de Cloudflare el registro CNAME que indique Railway).
-5. Entra en `https://<dominio>/admin`. Pon esa dirección en `PUBLIC_URL` si usas dominio propio.
+   Estas variables no se borran al volver a publicar (`keep_vars` en `wrangler.jsonc`).
+5. Entra en `/admin` con `admin` y tu contraseña. Desde **Usuarios** puedes añadir más personas.
 
-### Otro servidor con Docker (VPS, Fly.io…)
+Cada `push` a esa rama se publica solo. Para un dominio propio (p. ej. `admin.tudominio.com`): Worker › **Settings** › **Domains & Routes** › **Add** › **Custom domain**.
 
-```bash
-docker build -t detallarte-back .
-docker run -d --restart unless-stopped -p 3000:3000 --env-file .env \
-  -e DATA_DIR=/data/data -e UPLOADS_DIR=/data/uploads -v detallarte-datos:/data detallarte-back
-```
+**Límites del plan gratuito** (de sobra para la tienda): unas 100 000 peticiones al día y varios GB de base de datos. Las imágenes se guardan en la propia base de datos; el panel reduce las fotos grandes a 2000 px antes de subirlas para que ocupen poco.
 
-Ponlo detrás de HTTPS (Caddy, Nginx…) con `NODE_ENV=production`: la cookie de sesión solo funciona por HTTPS.
+## Despliegue en un servidor Node.js (alternativa)
 
-### Sin Docker
+Cualquier servidor con Node.js 22.13+ y disco persistente (VPS, Railway, Render, Fly.io…):
 
 ```bash
 npm ci --omit=dev
-NODE_ENV=production node src/server.js   # con un gestor como pm2 o systemd para que se reinicie
+NODE_ENV=production TRUST_PROXY=1 node src/server.js     # con pm2 o systemd para que se reinicie
+# o con Docker:
+docker build -t detallarte-back .
+docker run -d --restart unless-stopped -p 3000:3000 --env-file .env -e TRUST_PROXY=1 -v detallarte-datos:/app/data detallarte-back
 ```
+
+La base de datos es `DATA_DIR/detallarte.sqlite` (por defecto `data/`). Ponlo detrás de HTTPS (Caddy, Nginx…).
 
 ## Pruebas
 
@@ -159,13 +143,17 @@ npm test
 ## Estructura
 
 ```
-src/server.js       Servidor Express: API pública y API del panel
-src/store.js        Almacén JSON con copias de seguridad e historial
+wrangler.jsonc       Configuración de Cloudflare Workers
+src/app.js          API pública y del panel (común a Cloudflare y Node.js)
+src/worker.js       Arranque en Cloudflare Workers (Durable Object con SQLite)
+src/server.js       Arranque en Node.js (node:sqlite)
+src/store.js        Base de datos: contenido, copias, historial, encargos, mensajes, usuarios e imágenes
 src/auth.js         Contraseñas, sesión y limitador de intentos
 src/validate.js     Comprobaciones del contenido antes de guardar
-src/front-files.js  Lee y genera config.js / data.js / i18n.js
-admin/              Panel de administración (HTML, CSS y JS sin dependencias)
-scripts/            import-front (importar la web) y hash-password
+src/front-build.js  Genera config.js / data.js / i18n.js
+public/admin/       Panel de administración (HTML, CSS y JS sin dependencias)
+public/_headers     Cabeceras de seguridad del panel
+scripts/            import-front (copiar el catálogo de la web) y hash-password
 data/seed.json      Contenido inicial (copia del catálogo de la web)
-test/               Pruebas de la API
+test/               Pruebas de la API (npm test; TEST_URL=… para probar un servidor arrancado)
 ```

@@ -4,4 +4,4 @@ import { hashPassword } from '../src/auth.js';
 
 const pw = process.argv[2];
 if (!pw) { console.error('Uso: npm run hash-password -- "contraseña"'); process.exit(1); }
-console.log(hashPassword(pw));
+console.log(await hashPassword(pw));

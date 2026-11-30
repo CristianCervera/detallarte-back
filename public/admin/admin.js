@@ -123,11 +123,9 @@
       $('#pk-web', body).innerHTML = webImages().map((src) => fig(src, src.replace(/^assets\/img\//, ''))).join('') || '<p class="muted">Sin imágenes.</p>';
       body.addEventListener('click', (e) => { const f = e.target.closest('figure.pickable'); if (f) finish(f.dataset.src); });
       $('#pk-file', body).addEventListener('change', async (e) => {
-        const fd = new FormData();
-        fd.append('folder', $('#pk-folder', body).value);
-        [...e.target.files].forEach((f) => fd.append('files', f));
         try {
-          const r = await api('POST', '/uploads', fd);
+          toast('Subiendo…');
+          const r = await api('POST', '/uploads', await uploadForm($('#pk-folder', body).value, e.target.files));
           if (r.saved.length === 1) return finish(r.saved[0].url);
           toast(`${r.saved.length} imágenes subidas`);
           loadUp();
@@ -137,6 +135,32 @@
     });
   }
   const FOLDERS = ['productos', 'telas', 'colecciones', 'taller', 'otros'];
+
+  /** Reduce las fotos grandes (p. ej. del móvil) a 2000 px como máximo antes de subirlas. */
+  async function prepareImages(files) {
+    const out = [];
+    for (const f of files) {
+      if (!/^image\/(jpeg|png|webp)$/.test(f.type) || f.size < 1_200_000) { out.push(f); continue; }
+      try {
+        const bmp = await createImageBitmap(f);
+        const scale = Math.min(1, 2000 / Math.max(bmp.width, bmp.height));
+        const c = document.createElement('canvas');
+        c.width = Math.round(bmp.width * scale);
+        c.height = Math.round(bmp.height * scale);
+        c.getContext('2d').drawImage(bmp, 0, 0, c.width, c.height);
+        const type = f.type === 'image/jpeg' ? 'image/jpeg' : 'image/webp'; // webp conserva la transparencia
+        const blob = await new Promise((r) => c.toBlob(r, type, 0.86));
+        out.push(blob && blob.size < f.size ? new File([blob], f.name.replace(/\.\w+$/, type === 'image/jpeg' ? '.jpg' : '.webp'), { type }) : f);
+      } catch { out.push(f); }
+    }
+    return out;
+  }
+  async function uploadForm(folder, files) {
+    const fd = new FormData();
+    fd.append('folder', folder);
+    for (const f of await prepareImages([...files])) fd.append('files', f);
+    return fd;
+  }
 
   /** Todas las rutas de imagen que aparecen en el contenido (assets/img/… o /uploads/…). */
   function webImages() {
@@ -982,7 +1006,7 @@
     el.innerHTML = `
       <div class="dropzone" id="drop">Arrastra aquí las fotos o <label class="link">elígelas<input type="file" id="file" accept="image/jpeg,image/png,image/webp,image/gif" multiple hidden></label>
         <p><label class="inline">Carpeta <select id="up-folder">${FOLDERS.map((f) => `<option>${f}</option>`).join('')}</select></label></p>
-        <p class="hint">JPG, PNG, WebP o GIF de hasta 10 MB. Recomendado: JPG o WebP de unos 1600 px.</p></div>
+        <p class="hint">JPG, PNG, WebP o GIF. Las fotos grandes se reducen solas a 2000 px antes de subirlas.</p></div>
       <div class="toolbar"><select id="f"><option value="">Todas las carpetas</option>${FOLDERS.map((f) => `<option>${f}</option>`).join('')}</select></div>
       <div class="gallery" id="gal"></div>
       <div class="card" style="margin-top:20px"><h2>Imágenes que usa la web</h2><p class="hint">Fotos guardadas en la web (<code>assets/img/</code>) o aquí, que aparecen en productos, telas o configuración.</p><div class="gallery" id="web"></div></div>`;
@@ -993,11 +1017,9 @@
     };
     $('#web').innerHTML = [...used].map((s) => `<figure>${thumb(s, '')}<figcaption>${esc(s)}</figcaption></figure>`).join('');
     async function upload(files) {
-      const fd = new FormData();
-      fd.append('folder', $('#up-folder').value);
-      [...files].forEach((f) => fd.append('files', f));
       try {
-        const r = await api('POST', '/uploads', fd);
+        toast('Subiendo…');
+        const r = await api('POST', '/uploads', await uploadForm($('#up-folder').value, files));
         toast(`${r.saved.length} imágenes subidas${r.rejected.length ? ` · rechazadas: ${r.rejected.join(', ')}` : ''}`, !!r.rejected.length);
         list = await api('GET', '/uploads'); draw();
       } catch (e) { toast(e.message, true); }

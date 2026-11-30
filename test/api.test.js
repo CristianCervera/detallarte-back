@@ -8,20 +8,21 @@ import vm from 'node:vm';
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'dh-back-'));
 process.env.DATA_DIR = path.join(tmp, 'data');
 process.env.ADMIN_USER = 'admin';
-process.env.ADMIN_PASSWORD = 'clave-de-prueba';
+process.env.ADMIN_PASSWORD ||= 'clave-de-prueba';
 process.env.SESSION_SECRET = 'secreto-de-prueba';
-process.env.FRONT_URL = 'https://web.example';
+process.env.FRONT_URL ||= 'https://web.example';
 
-const { createApp } = await import('../src/server.js');
-const { createStore } = await import('../src/store.js');
+const { createNodeServer, configFromEnv } = await import('../src/server.js');
 
 let server, base, cookie = '';
 before(async () => {
-  const app = createApp({ store: createStore(process.env.DATA_DIR), uploadsDir: path.join(tmp, 'uploads') });
-  await new Promise((r) => { server = app.listen(0, r); });
+  // TEST_URL=http://127.0.0.1:8787 → prueba un servidor ya arrancado (p. ej. wrangler dev)
+  if (process.env.TEST_URL) { base = process.env.TEST_URL; return; }
+  server = createNodeServer({ dataDir: process.env.DATA_DIR, config: configFromEnv() });
+  await new Promise((r) => server.listen(0, r));
   base = `http://127.0.0.1:${server.address().port}`;
 });
-after(() => { server.close(); fs.rmSync(tmp, { recursive: true, force: true }); });
+after(() => { server?.close(); fs.rmSync(tmp, { recursive: true, force: true }); });
 
 const call = (method, url, body, headers = {}) => fetch(base + url, {
   method,
@@ -35,7 +36,7 @@ test('el panel pide sesión', async () => {
 });
 
 test('inicio de sesión y protección CSRF', async () => {
-  const r = await call('POST', '/admin/api/login', { user: 'admin', password: 'clave-de-prueba' });
+  const r = await call('POST', '/admin/api/login', { user: 'admin', password: process.env.ADMIN_PASSWORD });
   assert.equal(r.status, 200);
   cookie = r.headers.get('set-cookie').split(';')[0];
   assert.equal((await call('GET', '/admin/api/me')).status, 200);
@@ -69,7 +70,7 @@ test('rechaza contenido que rompería la web', async () => {
 });
 
 test('recibe encargos y mensajes desde la web', async () => {
-  const r = await call('POST', '/api/encargos', { nombre: 'Ana', email: 'ana@example.com', total: 45, items: [{ productId: 'calm-saco', name: 'Saco', qty: 1, price: 45 }] }, { origin: 'https://web.example' });
+  const r = await call('POST', '/api/encargos', { nombre: 'Ana', email: 'ana@example.com', total: 45, items: [{ productId: 'calm-saco', name: 'Saco', qty: 1, price: 45 }] }, { origin: process.env.FRONT_URL });
   assert.equal(r.status, 201);
   assert.equal((await call('POST', '/api/encargos', { nombre: 'X', email: 'x@x.com' }, { origin: 'https://otra.example' })).status, 403);
   assert.equal((await call('POST', '/api/mensajes', { nombre: 'Ana', email: 'ana@example.com', mensaje: 'Hola' })).status, 201);
@@ -91,7 +92,14 @@ test('sube imágenes y rechaza lo que no lo es', async () => {
   assert.equal(r.status, 201);
   const { saved } = await r.json();
   assert.match(saved[0].name, /^mi-tela-nueva-[0-9a-f]{6}\.png$/);
-  assert.equal((await fetch(`${base}/uploads/telas/${saved[0].name}`)).status, 200);
+  const img = await fetch(`${base}/uploads/telas/${saved[0].name}`);
+  assert.equal(img.status, 200);
+  assert.equal(img.headers.get('content-type'), 'image/png');
+  assert.deepEqual(Buffer.from(await img.arrayBuffer()), png);
+  const list = await (await call('GET', '/admin/api/uploads')).json();
+  assert.equal(list.length, 1);
+  assert.equal((await call('DELETE', `/admin/api/uploads/telas/${saved[0].name}`)).status, 200);
+  assert.equal((await fetch(`${base}/uploads/telas/${saved[0].name}`)).status, 404);
 
   const bad = new FormData();
   bad.append('files', new Blob(['<svg onload=alert(1)>'], { type: 'image/svg+xml' }), 'x.svg');
@@ -105,6 +113,24 @@ test('copias de seguridad y restauración', async () => {
   assert.equal(r.status, 200);
   const { content } = await (await call('GET', '/admin/api/content')).json();
   assert.notEqual(content.data.products[0].price, 99);
+});
+
+test('imagen grande en varios trozos', async () => {
+  const big = Buffer.alloc(2_500_000, 7); big[0] = 0xff; big[1] = 0xd8; big[2] = 0xff;
+  const fd = new FormData();
+  fd.append('folder', 'productos');
+  fd.append('files', new Blob([big], { type: 'image/jpeg' }), 'grande.jpg');
+  const { saved } = await (await fetch(base + '/admin/api/uploads', { method: 'POST', headers: { 'x-admin': '1', cookie }, body: fd })).json();
+  const back = Buffer.from(await (await fetch(`${base}/uploads/productos/${saved[0].name}`)).arrayBuffer());
+  assert.ok(back.equals(big));
+});
+
+test('el panel se sirve con cabeceras de seguridad', async () => {
+  const r = await fetch(base + '/admin/');
+  assert.equal(r.status, 200);
+  assert.match(r.headers.get('content-security-policy'), /frame-ancestors 'none'/);
+  assert.match(await r.text(), /Panel de administración/);
+  assert.equal((await fetch(base + '/admin/../src/app.js')).status, 404);
 });
 
 test('usuarios del panel', async () => {

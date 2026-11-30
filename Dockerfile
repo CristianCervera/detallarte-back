@@ -4,8 +4,7 @@ ENV NODE_ENV=production
 COPY package.json package-lock.json ./
 RUN npm ci --omit=dev
 COPY . .
-RUN mkdir -p data uploads
+RUN mkdir -p data
 EXPOSE 3000
-# Los datos (DATA_DIR) y las imágenes (UPLOADS_DIR) deben ir en un disco persistente
-# del proveedor (volumen de Railway, Fly.io, Docker -v…). Ver README › Despliegue.
+# La base de datos (DATA_DIR/detallarte.sqlite) debe ir en un disco persistente.
 CMD ["node", "src/server.js"]

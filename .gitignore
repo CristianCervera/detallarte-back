@@ -1,6 +1,7 @@
 node_modules/
 .env
+.dev.vars
+.wrangler/
+data/*.sqlite*
 data/store.json
 data/backups/
-uploads/*
-!uploads/.gitkeep
