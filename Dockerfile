@@ -4,8 +4,8 @@ ENV NODE_ENV=production
 COPY package.json package-lock.json ./
 RUN npm ci --omit=dev
 COPY . .
-RUN mkdir -p data uploads && chown -R node:node data uploads
-USER node
+RUN mkdir -p data uploads
 EXPOSE 3000
-VOLUME ["/app/data", "/app/uploads"]
+# Los datos (DATA_DIR) y las imágenes (UPLOADS_DIR) deben ir en un disco persistente
+# del proveedor (volumen de Railway, Fly.io, Docker -v…). Ver README › Despliegue.
 CMD ["node", "src/server.js"]

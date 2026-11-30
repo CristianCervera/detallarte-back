@@ -113,14 +113,42 @@ Solo se aceptan peticiones desde `FRONT_URL` (o `ALLOWED_ORIGINS`), con un máxi
 
 ## Despliegue
 
-Necesita un servidor Node con disco persistente (un VPS, Railway, Render, Fly.io…). Con Docker:
+Necesita un servidor Node con **disco persistente** (los datos y las fotos viven en archivos). Cloudflare Pages/Workers no sirve para este servidor.
+
+### Railway (recomendado)
+
+1. En [railway.com](https://railway.com) › **New Project** › **Deploy from GitHub repo** › `detallarte-back`. Usará el `Dockerfile`. En **Settings › Source** elige la rama que quieras publicar (p. ej. `main`).
+2. En el servicio: clic derecho › **Attach volume** con *Mount path* `/data`.
+3. En **Variables**:
+   ```
+   NODE_ENV=production
+   DATA_DIR=/data/data
+   UPLOADS_DIR=/data/uploads
+   ADMIN_USER=admin
+   ADMIN_PASSWORD=<resultado de: npm run hash-password -- "tu contraseña">
+   SESSION_SECRET=<cadena larga aleatoria: node -e "console.log(require('crypto').randomBytes(32).toString('hex'))">
+   FRONT_URL=https://<dirección de la web>
+   ```
+   (Railway pone `PORT` solo.)
+4. En **Settings › Networking** › **Generate Domain** (o **Custom Domain**, p. ej. `admin.tudominio.com`, creando en el DNS de Cloudflare el registro CNAME que indique Railway).
+5. Entra en `https://<dominio>/admin`. Pon esa dirección en `PUBLIC_URL` si usas dominio propio.
+
+### Otro servidor con Docker (VPS, Fly.io…)
 
 ```bash
 docker build -t detallarte-back .
-docker run -d -p 3000:3000 --env-file .env -v detallarte-data:/app/data -v detallarte-uploads:/app/uploads detallarte-back
+docker run -d --restart unless-stopped -p 3000:3000 --env-file .env \
+  -e DATA_DIR=/data/data -e UPLOADS_DIR=/data/uploads -v detallarte-datos:/data detallarte-back
 ```
 
-Ponlo detrás de HTTPS y usa `NODE_ENV=production`.
+Ponlo detrás de HTTPS (Caddy, Nginx…) con `NODE_ENV=production`: la cookie de sesión solo funciona por HTTPS.
+
+### Sin Docker
+
+```bash
+npm ci --omit=dev
+NODE_ENV=production node src/server.js   # con un gestor como pm2 o systemd para que se reinicie
+```
 
 ## Pruebas
 
